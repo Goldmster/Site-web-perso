@@ -58,9 +58,9 @@ boutonNuit.addEventListener("click", () => {
 });
 
 // ===== BOUTONS DE LA NAV =====
-const boutonPanier = creer("button", "btn-panier", "");
-const boutonConnexion = creer("button", "btn-panier", "");
-nav.append(boutonPanier, boutonConnexion);
+// const boutonPanier = creer("button", "btn-panier", "");
+// const boutonConnexion = creer("button", "btn-panier", "");
+// nav.append(boutonPanier, boutonConnexion);
 
 // ===== BOÎTES (toutes cachées au départ) =====
 const STYLE_CHAMP = "display:block; margin:8px auto; padding:8px; width:80%; box-sizing:border-box;";

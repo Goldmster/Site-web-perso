@@ -45,7 +45,16 @@ nav {
 #niveau {
     font-weight: bold;
 }
-
+#btn-panier {
+    margin: 4px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2F6F8F;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+}
 /* Les boutons */
 .boutons button {
     margin: 4px;
@@ -66,6 +75,11 @@ nav {
     text-decoration: none;
     color: white;
     cursor: pointer;
+}
+#ajout_panier {
+    text-decoration: none;
+    color: white;
+    cursor: pointer;    
 }
 
 .boutons button:hover {
