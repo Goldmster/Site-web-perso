@@ -27,7 +27,7 @@ body {
     width: bold;
     font-size: 1rem;
     text-transform: uppercase;
-    color: white;
+    color: rgb(110, 45, 45);
 }
 
 .input-container {
@@ -39,7 +39,7 @@ body {
     padding: 15px 20px;
     width: 275px;
     border-radius: 30px;
-    border: 0px solid white;
+    border: 0px solid rgb(63, 7, 7);
     box-shadow: 0 0 5px black;
     margin-bottom: 20px;
     background: transparent;
@@ -53,7 +53,7 @@ body {
 }
 
 input::placeholder {
-    color: white;
+    color: rgb(78, 2, 2);
     font-size: 0.8rem;
 }
 
@@ -65,7 +65,7 @@ input::placeholder {
 
 .forgot-password a {
     text-decoration: none;
-    color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
     font-size: 14px;
 }
 
