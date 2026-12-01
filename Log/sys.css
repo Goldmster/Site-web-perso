@@ -53,7 +53,7 @@ body {
 }
 
 input::placeholder {
-    color: rgb(78, 2, 2);
+    color: C;
     font-size: 0.8rem;
 }
 
@@ -82,12 +82,12 @@ input::placeholder {
     margin-bottom: 20px;
     font-family: sans-serif;
     font-weight: 900;
-    background: white;
+    background: rgb(104, 228, 245);
     cursor: pointer;
 }
 
 .submit:hover {
-    box-shadow: 0 0 9px rgba(255, 255, 255, 0.662);
+    box-shadow: 0 0 9px rgba(99, 89, 89, 0.662);
 }
 
 .signup {
