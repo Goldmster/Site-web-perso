@@ -28,7 +28,7 @@
     <p id="store"></p>
     <main id="carte" class="carte">
         <main>
-            <div id="prod">
+            <section id="prod">
 
                 <!--Prod1-->
                 <img id="portrait" src="src_images/SUV.png" alt="Still Got ur voicemail">
@@ -199,15 +199,16 @@
                 </p>
                 <p id="prix">15 CHF</p>
                 <div class="boutons">
-                    <button type="button" onclick="toggleSample('LN')">Prévisualiser</button>
+                    <button type="button" onclick="toggleSample('EKM')">Prévisualiser</button>
                     <button id="achat">Acheter</button>
-                    <audio id="LN" controls>
-                        <source src="src_audio/EKM.mp3" type="audio/mpeg">
+                    <audio id="EKM" controls>
+                        <source src="src_audio/EKM.mp3" type="audio/mp3">
                         Your browser does not support the audio element.
                     </audio>
                     <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
                 </div>
-                <div id="pack">
+            </section>
+                <section id="pack">
                     <!--Pack 1-->
                     <img id="portrait" src="src_images/Her Loss.png" alt="Mon Pack">
                     <h1 id="nom">Her Loss</h1>
@@ -222,8 +223,7 @@
                         <button id="achat">Acheter</button>
                         <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
                     </div>
-                </div>
-            </div>
+                </section>
 
         </main>
         <script src="store.js"></script>
