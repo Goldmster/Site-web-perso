@@ -1,83 +1,511 @@
+/* =========================================================
+    1. BASE DE LA PAGE
+    Les couleurs et la police de base du fichier original
+    sont conservées.
+   ========================================================= */
 body {
     font-family: Arial, sans-serif;
     background-color: #EEE6D8;
     color: #333333;
     margin: 0;
 }
-head {
-    background-color: #2d6a4f;
-    color: white;
-    padding: 20px;
-}
+
+/* =========================================================
+    2. TITRE PRINCIPAL
+   ========================================================= */
 h1 {
     margin: 0;
     font-size: 35px;
     font-family: "Sofia";
     color: white;
     background-color: #93441A;
+    padding: 12px;
+}
 
+/* =========================================================
+    3. NAVIGATION LATÉRALE RÉTRACTABLE
+    Le menu est fixé à gauche. La case #menu-toggle permet
+    de le masquer ou de l'afficher sans JavaScript.
+   ========================================================= */
+
+/* Case à cocher masquée : elle pilote l'état du menu. */
+#menu-toggle {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
 }
-nav {
-    margin-top: 25px;
-    padding: 10px;
-    font-size: 20px;
+
+/* Bouton à trois lignes pour ouvrir/fermer le menu. */
+.menu-button {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 1001;
+    width: 42px;
+    height: 42px;
+    padding: 8px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    cursor: pointer;
+    background-color: #93441A;
+}
+
+/* Apparence des trois lignes du bouton. */
+.menu-button span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: white;
+}
+
+/* Position et dimensions du menu latéral. */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 250px;
+    height: 100vh;
+    box-sizing: border-box;
+    padding: 75px 18px 20px;
+    overflow-y: auto;
+    background-color: #EEE6D8;
+    border-right: 1px solid #93441A;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform 0.3s ease;
+}
+
+/* Titre de la navigation latérale. */
+.sidebar h2 {
+    margin: 0 0 10px;
+    color: #B67332;
+    font-size: 22px;
+}
+
+/* Liens du menu : les destinations d'origine sont conservées. */
+.sidebar a {
+    color: #333333;
+    font-size: 18px;
+    font-family: "Boucherie Block", Arial, sans-serif;
+    text-decoration: none;
+}
+
+/* Effet au survol des liens du menu. */
+.sidebar a:hover {
+    color: rgb(56, 163, 145);
+    text-decoration: none;
+}
+
+/* Menu rétracté lorsque la case n'est pas cochée. */
+#menu-toggle:not(:checked)~.sidebar {
+    transform: translateX(-100%);
+}
+
+/* Le contenu prend toute la largeur quand le menu est fermé. */
+main {
+    margin-left: 0;
+    padding: 0 20px;
+    font-family: "Times New Roman", serif;
+    transition: margin-left 0.3s ease;
+}
+
+/* Quand le menu est ouvert, le contenu est décalé à droite. */
+#menu-toggle:checked~main {
+    margin-left: 250px;
+}
+
+/* =========================================================
+    4. EN-TÊTE DE LA PAGE
+   ========================================================= */
+.page-header {
+    padding-top: 15px;
+    margin-bottom: 25px;
+}
+
+/* =========================================================
+    5. SECTIONS ABOUT
+    Chaque partie dispose d'un espace et d'une bordure afin
+    de bien distinguer CV, lettre, expérience et contacts.
+   ========================================================= */
+.about-section {
+    margin: 25px 0;
+    padding: 18px;
+    border: 1px solid #4CAF50;
+}
+
+/* Titres des sections principales. */
+.about-section>h2 {
     text-align: center;
-    font-family: "Boucherie Block";
+    color: #B67332;
+    padding: 10px;
+    margin-top: 0;
 }
+
+/* =========================================================
+    6. INTRODUCTION
+   ========================================================= */
 #intro {
     font-weight: bold;
     padding-left: 10px;
     font-size: 15px;
 }
+
+/* =========================================================
+    7. LOISIRS ET ACTIVITÉS
+    Les styles de texte et couleurs existants sont conservés.
+   ========================================================= */
 #loisirs {
     font-weight: bold;
     padding: 10px;
     font-size: 15px;
 }
+
 #loisirs h2 {
     text-align: center;
     color: #B67332;
 }
+
 #loisirs h3 {
     text-align: left;
     font-size: 20px;
     color: #DAAB3A;
 }
+
 #loisirs p {
     text-align: left;
     font-size: 15px;
 }
+
 #loisirs li {
     color: rgb(102, 102, 153);
-    ol.c {list-style-type: upper-roman;}
 }
-#com h2{
-text-align: center;
-padding: 10px;
-font-size: 25px;
-}
+
+/* =========================================================
+    8. AVIS
+    Les avis existants sont conservés dans la section expérience.
+   ========================================================= */
 #com {
-padding: 10px;
-font-size: 15px;
+    padding: 10px;
+    font-size: 15px;
 }
-#lien {
-    text-decoration-line: none;
-    a:hover {
-        color: rgb(56, 163, 145);
-        text-decoration: none;
-    }
+
+#com h2 {
+    text-align: center;
+    padding: 10px;
+    font-size: 25px;
 }
-#dm{
-    a:hover {
+
+/* =========================================================
+    9. LIENS DE CONTACT
+   ========================================================= */
+#contacts a {
+    color: #333333;
+    text-decoration: none;
+}
+
+#contacts a:hover {
+    color: rgb(56, 163, 145);
+    text-decoration: none;
+}
+
+/* Effet de survol du lien DM existant. */
+#dm a:hover {
     color: rgb(93, 187, 105);
     text-decoration: none;
-    
-    }
 }
+
+/* =========================================================
+    10. PIED DE PAGE
+   ========================================================= */
 footer {
     margin-top: 25px;
+    padding: 10px;
     font-weight: bold;
     text-align: center;
     font-size: 10px;
     color: rgb(141, 137, 137);
+}
+
+/* =========================================================
+    11. ADAPTATION AUX PETITS ÉCRANS
+    Sur mobile, le contenu ne se décale pas sous le menu :
+    la navigation se superpose et reste rétractable.
+   ========================================================= */
+@media (max-width: 700px) {
+    #menu-toggle:checked~main {
+        margin-left: 0;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    h1 {
+        padding-left: 55px;
+        font-size: 28px;
+    }
+
+    .about-section {
+        padding: 12px;
+    }
+}
+
+/* =========================================================
+    1. BASE DE LA PAGE
+    Les couleurs et la police de base du fichier original
+    sont conservées.
+   ========================================================= */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EEE6D8;
+    color: #333333;
+    margin: 0;
+}
+
+/* =========================================================
+    2. TITRE PRINCIPAL
+   ========================================================= */
+h1 {
+    margin: 0;
+    font-size: 35px;
+    font-family: "Sofia";
+    color: white;
+    background-color: #93441A;
+    padding: 12px;
+}
+
+/* =========================================================
+    3. NAVIGATION LATÉRALE RÉTRACTABLE
+    Le menu est fixé à gauche. La case #menu-toggle permet
+    de le masquer ou de l'afficher sans JavaScript.
+   ========================================================= */
+
+/* Case à cocher masquée : elle pilote l'état du menu. */
+#menu-toggle {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Bouton à trois lignes pour ouvrir/fermer le menu. */
+.menu-button {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 1001;
+    width: 42px;
+    height: 42px;
+    padding: 8px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    cursor: pointer;
+    background-color: #93441A;
+}
+
+/* Apparence des trois lignes du bouton. */
+.menu-button span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: white;
+}
+
+/* Position et dimensions du menu latéral. */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 250px;
+    height: 100vh;
+    box-sizing: border-box;
+    padding: 75px 18px 20px;
+    overflow-y: auto;
+    background-color: #EEE6D8;
+    border-right: 1px solid #93441A;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform 0.3s ease;
+}
+
+/* Titre de la navigation latérale. */
+.sidebar h2 {
+    margin: 0 0 10px;
+    color: #B67332;
+    font-size: 22px;
+}
+
+/* Liens du menu : les destinations d'origine sont conservées. */
+.sidebar a {
+    color: #333333;
+    font-size: 18px;
+    font-family: "Boucherie Block", Arial, sans-serif;
+    text-decoration: none;
+}
+
+/* Effet au survol des liens du menu. */
+.sidebar a:hover {
+    color: rgb(56, 163, 145);
+    text-decoration: none;
+}
+
+/* Menu rétracté lorsque la case n'est pas cochée. */
+#menu-toggle:not(:checked)~.sidebar {
+    transform: translateX(-100%);
+}
+
+/* Le contenu prend toute la largeur quand le menu est fermé. */
+main {
+    margin-left: 0;
+    padding: 0 20px;
+    font-family: "Times New Roman", serif;
+    transition: margin-left 0.3s ease;
+}
+
+/* Quand le menu est ouvert, le contenu est décalé à droite. */
+#menu-toggle:checked~main {
+    margin-left: 250px;
+}
+
+/* =========================================================
+    4. EN-TÊTE DE LA PAGE
+   ========================================================= */
+.page-header {
+    padding-top: 15px;
+    margin-bottom: 25px;
+}
+
+/* =========================================================
+    5. SECTIONS ABOUT
+    Chaque partie dispose d'un espace et d'une bordure afin
+    de bien distinguer CV, lettre, expérience et contacts.
+   ========================================================= */
+.about-section {
+    margin: 25px 0;
+    padding: 18px;
+    border: 1px solid #4CAF50;
+}
+
+/* Titres des sections principales. */
+.about-section>h2 {
+    text-align: center;
+    color: #B67332;
+    padding: 10px;
+    margin-top: 0;
+}
+
+/* =========================================================
+    6. INTRODUCTION
+   ========================================================= */
+#intro {
+    font-weight: bold;
+    padding-left: 10px;
+    font-size: 15px;
+}
+
+/* =========================================================
+    7. LOISIRS ET ACTIVITÉS
+    Les styles de texte et couleurs existants sont conservés.
+   ========================================================= */
+#loisirs {
+    font-weight: bold;
+    padding: 10px;
+    font-size: 15px;
+}
+
+#loisirs h2 {
+    text-align: center;
+    color: #B67332;
+}
+
+#loisirs h3 {
+    text-align: left;
+    font-size: 20px;
+    color: #DAAB3A;
+}
+
+#loisirs p {
+    text-align: left;
+    font-size: 15px;
+}
+
+#loisirs li {
+    color: rgb(102, 102, 153);
+}
+
+/* =========================================================
+    8. AVIS
+    Les avis existants sont conservés dans la section expérience.
+   ========================================================= */
+#com {
+    padding: 10px;
+    font-size: 15px;
+}
+
+#com h2 {
+    text-align: center;
+    padding: 10px;
+    font-size: 25px;
+}
+
+/* =========================================================
+    9. LIENS DE CONTACT
+   ========================================================= */
+#contacts a {
+    color: #333333;
+    text-decoration: none;
+}
+
+#contacts a:hover {
+    color: rgb(56, 163, 145);
+    text-decoration: none;
+}
+
+/* Effet de survol du lien DM existant. */
+#dm a:hover {
+    color: rgb(93, 187, 105);
+    text-decoration: none;
+}
+
+/* =========================================================
+    10. PIED DE PAGE
+   ========================================================= */
+footer {
+    margin-top: 25px;
+    padding: 10px;
+    font-weight: bold;
+    text-align: center;
+    font-size: 10px;
+    color: rgb(141, 137, 137);
+}
+
+/* =========================================================
+    11. ADAPTATION AUX PETITS ÉCRANS
+    Sur mobile, le contenu ne se décale pas sous le menu :
+    la navigation se superpose et reste rétractable.
+   ========================================================= */
+@media (max-width: 700px) {
+    #menu-toggle:checked~main {
+        margin-left: 0;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    h1 {
+        padding-left: 55px;
+        font-size: 28px;
+    }
+
+    .about-section {
+        padding: 12px;
+    }
 }

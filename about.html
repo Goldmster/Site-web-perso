@@ -1,104 +1,198 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 
 <head>
+    <!-- =====================================================
+        1. CONFIGURATION DE LA PAGE
+        ===================================================== -->
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Bright C. Ebai</title>
     <link rel="stylesheet" href="me.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
-    <style>
-        main {
-            font-family: "Time New Roman";
-        }
-
-        div main {
-            margin: 100px;
-            border: 1px solid #4CAF50;
-        }
-    </style>
 </head>
 
 <body>
-    <header>
-        <h1> About - Bright C. Ebai </h1>
-        <nav id="lien">
-            <a href="index.html">Home</a>
-            <a href="store.html">Store</a>
-            <a href="https://linktr.ee/prodbybrightlab">Linktree</a>
-            <!-- <a href="https://fr.wikipedia.org/wiki/PartyNextDoor">Pnd</a>
-                        <a href="https://fr.wikipedia.org/wiki/Drake_(rappeur)">Drake</a>
-                        <a href="https://fr.wikipedia.org/wiki/Tiakola">Tiakola</a>
-                        <a href="https://fr.wikipedia.org/wiki/Young_Thug">Young Thug</a> -->
-        </nav>
-    </header>
+    <!-- =====================================================
+        2. COMMANDE DE LA BARRE LATÉRALE
+        La case à cocher permet d'ouvrir et de rétracter le menu
+        sans JavaScript. Le label sert de bouton.
+        ===================================================== -->
+    <input type="checkbox" id="menu-toggle" aria-label="Ouvrir ou fermer le menu">
+
+    <label for="menu-toggle" class="menu-button" aria-label="Afficher ou masquer la navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <!-- =====================================================
+        3. NAVIGATION LATÉRALE
+        Les liens internes dirigent vers les différentes
+        sections de la page. Les liens existants sont conservés.
+        ===================================================== -->
+    <nav id="lien" class="sidebar">
+        <h2>Navigation</h2>
+        <a href="index.html">Home</a>
+        <a href="store.html">Store</a>
+        <a href="#cv">CV</a>
+        <a href="#lettre">Lettre de motivation</a>
+        <a href="#experience">Expérience / ce que je fais</a>
+        <a href="#contacts">Mes contacts</a>
+        <a href="https://linktr.ee/prodbybrightlab">Linktree</a>
+    </nav>
+
+    <!-- =====================================================
+        4. CONTENU PRINCIPAL
+        Chaque section possède un identifiant utilisé par
+        les liens de la navigation latérale.
+        ===================================================== -->
     <main>
-        <div id="intro">
-            <p>
-                Je m'appelle Bright C. je suis né le 01. novembre 2010.<br>
-                Je suis un ancien joueur du FC stade Payerne.
-            </p>
-        </div>
-        <div id="loisirs">
-            <h2>Mes Loisirs</h2>
-            <h3>FOOTBALL</h3>
-            <P>Je suis un latéral et j'arrive à jouer des deux côtés.</P>
-            <h3>JOUER AU JEUX VIDÉOS</h3>
-            <p>Je joue à plusieurs jeux vidéos comme:<br>
-            <ul>
-                <li>BattleField 6</li>
-                <li>Call of Duty</li>
-                <li>FIFA</li>
-            </ul>
-            </p>
-            <h3>J'AIME CRÉER DES JEUX</h3>
-            <p>Chez moi je crée des jeux sur Roblox studio. J'ai créer des jeux comme :<br>
-            <ul>
-                <li>
-                    Creator Empire Tycoon
-                </li>
-                <li>
-                    Animorph
-                </li>
-                <li>
-                    Minecraft Obby
-                </li>
-            </ul>
-            </p>
-            <h3>JE FAIS AUSSI DES PRODS</h3>
-            <P>Je Fais des sons sur Fl Studio 26, j'ai fais plusieurs prods et la je suis entrain de collaborer et
-                rechercher des artistes pour poser sur mes prods.
-            </P><br>
-            <p>Je suis actuellement à la recherche d'artiste R&B pour poser sur mes prods</p>
-            <p id="dm">
-                <strog><a href="https://www.tiktok.com/@prodbybrightlab?_r=1&_t=zn-946mndayczw">DM OUVERT!</a></strog>
-            </p>
-        </div>
-        <section id="com">
+        <!-- En-tête de la page -->
+        <header class="page-header">
+            <h1>About - Bright C. Ebai</h1>
+        </header>
+
+        <!-- =================================================
+            SECTION 1 : CV
+            Ajouter les informations personnelles et le CV
+            aux emplacements indiqués par les commentaires.
+            ================================================= -->
+        <section id="cv" class="about-section">
+            <h2>CV</h2>
+            <!-- À compléter : ajouter ici les informations du CV. -->
+            <!-- À compléter : ajouter ici un lien vers le CV PDF, si nécessaire. -->
+            <!-- Présentation -->
             <div>
-                <h2>Avis</h2>
-                <p><strong><i>M. gameball</i></strong></p>
-                <p>★★★★☆</p>
-                <p>Un élève intelligent et très avancer</p>
-            </div>
-            <div>
-                <p><strong><i>Mrs. dametime</i></strong></p>
-                <p>★★★★★</p>
-                <p>Un élève intelligent</p>
-            </div>
-            <div>
-                <p><strong><i>Mr. Colby Chen</i></strong></p>
-                <p>★★★★★</p>
-                <p>Very nice.</p>
-            </div>
-            <div>
-                <p><strong><i>Mr. Ken Pham</i></strong></p>
-                <p>★★★★★</p>
-                <p>Un élève très tuff et travaille avec du style</p>
+                <p>Bright C. Ebai</p>
+                <p>01.11.2010</p>
+                <p>+41 76 796 35 93</p>
+                <p>Montreux, Suisse</p>
+                <a mailto="bright.ebai@eduvaud.ch">bright.ebai@eduvaud.ch</a>
+                <p>Footballeur (FC Stade Payerne)</p>
             </div>
         </section>
+
+        <!-- =================================================
+            SECTION 2 : LETTRE DE MOTIVATION
+            Le texte de la lettre sera ajouté ultérieurement.
+            ================================================= -->
+        <section id="lettre" class="about-section">
+            <h2>Lettre de motivation</h2>
+            <!-- À compléter : ajouter ici la lettre de motivation. -->
+            <p>
+
+                Demande d'apprentissage en tant qu'informaticien
+                Madame, Monsieur,
+                Actuellement pré-apprenti à l'École Technique des Métiers de Lausanne depuis août
+                2026, je me permets de vous adresser ma candidature en tant qu'apprenti pour intégrer
+                la filière d'informatique au sein de votre entreprise pour début août 2027.<br>
+                Je suis profondément intéressé par le domaine informatique, un secteur qui est
+                indispensable au monde de demain. Je suis convaincu que l'avenir ne pourra se
+                construire sans une solide maîtrise des technologies numériques, et c'est précisément
+                ce qui me motive à me former dans ce métier.<br>
+                Sérieux, motivé et très consciencieux, je suis convaincu que le fait de suivre une
+                formation dans votre entreprise m'offrira les connaissances et les compétences
+                nécessaires pour envisager un futur professionnel solide dans l'informatique. De nature
+                curieuse et engagée, je mettrai tout en œuvre pour relever les défis qui me seront
+                confiés.<br>
+
+                Dans l'attente d'avoir l'opportunité de vous rencontrer, Je vous adresse, Madame,
+                Monsieur, mes respectueuses salutations.
+                Ebai C. Bright
+                Annexes :
+                Curriculum Vitae
+                Bulletins scolaires
+                Rapports de stage
+            </p>
+        </section>
+
+        <!-- =================================================
+            SECTION 3 : EXPÉRIENCE / CE QUE JE FAIS
+            Les informations déjà présentes dans le fichier
+            original sont conservées dans cette section.
+            ================================================= -->
+        <section id="experience" class="about-section">
+            <!-- y -->
+
+            <!-- Loisirs et activités existants -->
+            <div id="loisirs">
+                <h2>Mes Loisirs</h2>
+
+                <h3>FOOTBALL</h3>
+                <p>Je suis un latéral et j'arrive à jouer des deux côtés.</p>
+
+                <h3>JOUER AU JEUX VIDÉOS</h3>
+                <p>Je joue à plusieurs jeux vidéos comme:</p>
+                <ul>
+                    <li>BattleField 6</li>
+                    <li>Call of Duty</li>
+                    <li>FIFA</li>
+                </ul>
+
+                <h3>J'AIME CRÉER DES JEUX</h3>
+                <p>Chez moi je crée des jeux sur Roblox studio. J'ai créer des jeux comme :</p>
+                <ul>
+                    <li>Creator Empire Tycoon</li>
+                    <li>Animorph</li>
+                    <li>Minecraft Obby</li>
+                </ul>
+
+                <h3>JE FAIS AUSSI DES PRODS</h3>
+                <p>Je Fais des sons sur Fl Studio 26, j'ai fais plusieurs prods et la je suis entrain de collaborer et
+                    rechercher des artistes pour poser sur mes prods.
+                </p>
+                <p>Je suis actuellement à la recherche d'artiste R&amp;B pour poser sur mes prods</p>
+                <p id="dm">
+                    <strong><a href="https://www.tiktok.com/@prodbybrightlab?_r=1&amp;_t=zn-946mndayczw">DM
+                            OUVERT!</a></strong>
+                </p>
+            </div>
+
+            <!-- Avis déjà présents dans la page d'origine -->
+            <section id="com">
+                <h2>Avis</h2>
+                <div>
+                    <p><strong><i>M. gameball</i></strong></p>
+                    <p>★★★★☆</p>
+                    <p>Un élève intelligent et très avancer</p>
+                </div>
+                <div>
+                    <p><strong><i>Mrs. dametime</i></strong></p>
+                    <p>★★★★★</p>
+                    <p>Un élève intelligent</p>
+                </div>
+                <div>
+                    <p><strong><i>Mr. Colby Chen</i></strong></p>
+                    <p>★★★★★</p>
+                    <p>Very nice.</p>
+                </div>
+                <div>
+                    <p><strong><i>Mr. Ken Pham</i></strong></p>
+                    <p>★★★★★</p>
+                    <p>Un élève très tuff et travaille avec du style</p>
+                </div>
+            </section>
+        </section>
+
+        <!-- =================================================
+            SECTION 4 : MES CONTACTS
+            Les liens de contact déjà présents sont conservés.
+            Ajouter d'autres coordonnées aux commentaires.
+            ================================================= -->
+        <section id="contacts" class="about-section">
+            <h2>Mes contacts</h2>
+            <p><a href="https://linktr.ee/prodbybrightlab">Linktree</a></p>
+            <p><a href="https://www.tiktok.com/@prodbybrightlab?_r=1&amp;_t=zn-946mndayczw">TikTok - DM OUVERT!</a></p>
+            <!-- À compléter : ajouter ici une adresse e-mail de contact. -->
+            <!-- À compléter : ajouter ici d'autres moyens de contact, si nécessaire. -->
+        </section>
+
+        <!-- Pied de page -->
+        <footer>
+            ©Ebai C. Bright
+        </footer>
     </main>
 </body>
-<footer>
-    ©Ebai C. Bright
-</footer>
 
 </html>
