@@ -1,33 +1,37 @@
 <!DOCTYPE html>
-    <html lang="fr">
-        <head>
-            <meta charset="UTF-8" />
-            <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-            <link rel="stylesheet" href="store.css" />
-            <title>My Store</title>
-            <link rel="icon" type="image/x-icon" href="Favicons\favicon.ico">
-            <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
-            <section id="secret" class="cache">
-                <p>© prod.BsK</p>
-                <a id="lien" href="https://on.soundcloud.com/99T4XaYLO2asvnvNMZ">En savoir plus</a>
-            </section>
-            <nav>
-                <a href="index.html">Home</a>
-                <a href="about.html">About</a>
-                <a href="https://linktr.ee/prodbybrightlab">Linktree</a>
-            </nav>
-            <section>
-                <!-- <button id="btn-panier">Panier</button>Il y a un problème je ne peux pas avec les connaissance que j'ai faire un panier sur du web static -->
-            </section>
-        </head>
-        <body>
-            <h1>My Store</h1>
-            <p id="store"></p>
-            <main id="carte" class="carte">
-            <main>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="store.css" />
+    <title>My Store</title>
+    <link rel="icon" type="image/x-icon" href="Favicons\favicon.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+    <section id="secret" class="cache">
+        <p>© prod.BsK</p>
+        <a id="lien" href="https://on.soundcloud.com/99T4XaYLO2asvnvNMZ">En savoir plus</a>
+    </section>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="https://linktr.ee/prodbybrightlab">Linktree</a>
+    </nav>
+    <section>
+        <!-- <button id="btn-panier">Panier</button>Il y a un problème je ne peux pas avec les connaissance que j'ai faire un panier sur du web static -->
+    </section>
+</head>
+
+<body>
+    <h1>My Store</h1>
+    <p id="store"></p>
+    <main id="carte" class="carte">
+        <main>
+            <div id="prod">
+
                 <!--Prod1-->
-                <img id="portrait" src=".\src\SUV.png" alt="Still Got ur voicemail">
+                <img id="portrait" src="src_images/SUV.png" alt="Still Got ur voicemail">
                 <h1 id="nom">Still Got ur voicemail</h1>
                 <p id="niveau">RnB</p>
                 <p id="description">
@@ -37,12 +41,16 @@
                 </p>
                 <p id="prix">15 CHF</p>
                 <div class="boutons">
-                    <button> <a id="previ" href="https://soundcloud.com/prodbybrightlab/free-still-got-your-voicemail?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">Prévisualiser</a></button>
+                    <button type="button" onclick="toggleSample('voicemail')">Prévisualiser</button>
                     <button id="achat">Acheter</button>
+                    <audio id="voicemail" controls>
+                        <source src="horse.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
                     <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
                 </div>
                 <!--Prod2-->
-                <img id="portrait" src=".\src\Don toliver.png" alt="DON'T FORGET">
+                <img id="portrait" src="src_images/Don toliver.png" alt="DON'T FORGET">
                 <h1 id="nom">DON'T FORGET</h1>
                 <p id="niveau">RnB</p>
                 <p id="description">
@@ -52,12 +60,16 @@
                 </p>
                 <p id="prix">15 CHF</p>
                 <div class="boutons">
-                    <button> <a id="previ" href="https://soundcloud.com/prodbybrightlab/dont-forget-prodbybrightlab?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">Prévisualiser</a></button>
+                    <button type="button" onclick="toggleSample('DontForget')">Prévisualiser</button>
                     <button id="achat">Acheter</button>
+                    <audio id="DontForget" controls>
+                        <source src="horse.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
                     <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
                 </div>
                 <!--Prod3-->
-                <img id="portrait" src=".\src\Somewhere.png" alt="SOMEWHERE">
+                <img id="portrait" src="src_images/Somewhere.png" alt="SOMEWHERE">
                 <h1 id="nom">SOMEWHERE</h1>
                 <p id="niveau">RnB</p>
                 <p id="description">
@@ -67,25 +79,17 @@
                 </p>
                 <p id="prix">15 CHF</p>
                 <div class="boutons">
-                    <button> <a id="previ" href="https://soundcloud.com/prodbybrightlab/bl_somewhere_gminor_125bpm?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">Prévisualiser</a></button>
+                    <button type="button" onclick="toggleSample('SOMEWHERE')">Prévisualiser</button>
                     <button id="achat">Acheter</button>
+                    <audio id="SOMEWHERE" controls>
+                        <source src="horse.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
                     <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
                 </div>
-                <!--Prod3-->
-                <img id="portrait" src=".\src\Her Loss.png" alt="Mon Pack">
-                <h1 id="nom">Mon Pack</h1>
-                <p id="niveau">RnB</p>
-                <p id="description">
-                    👤 prod.BsK'
-                </p>
-                <p id="prix">25 CHF</p>
-                <div class="boutons">
-                    <button> <a id="previ" href="https://soundcloud.com/prodbybrightlab/sets/her-loss?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">Prévisualiser</a></button>
-                    <button id="achat">Acheter</button>
-                    <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
-                </div>
+
                 <!--Prod4-->
-                <img id="portrait" src="src\NOt even mad.png" alt="Not even Mad">
+                <img id="portrait" src="src_images/NOt even mad.png" alt="Not even Mad">
                 <h1 id="nom">Not Even Mad</h1>
                 <p id="niveau">RnB</p>
                 <p id="description">
@@ -95,13 +99,18 @@
                 </p>
                 <p id="prix">15 CHF</p>
                 <div class="boutons">
-                    <button> <a id="previ" href="https://soundcloud.com/prodbybrightlab/free-not-even-mad-prod-bsk?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">Prévisualiser</a></button>
+                    <button type="button" onclick="toggleSample('Mad')">Prévisualiser</button>
                     <button id="achat">Acheter</button>
+                    <audio id="Mad" controls>
+                        <source src="horse.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
                     <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
                 </div>
+
                 <!--Prod5-->
-                <img id="portrait" src="src\DMt.png" alt="Flashbacks">
-                <h1 id="nom">Flashbacks</h1>
+                <img id="portrait" src="src_images/DMt.png" alt="DMT">
+                <h1 id="nom">Didn't Mean It</h1>
                 <p id="niveau">RnB</p>
                 <p id="description">
                     👤 prod.BsK'
@@ -110,12 +119,16 @@
                 </p>
                 <p id="prix">15 CHF</p>
                 <div class="boutons">
-                    <button> <a id="previ" href="https://soundcloud.com/prodbybrightlab/free-didnt-mean-it-prod-bsk?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">Prévisualiser</a></button>
+                    <button type="button" onclick="toggleSample('DMT')">Prévisualiser</button>
                     <button id="achat">Acheter</button>
+                    <audio id="DMT" controls>
+                        <source src="horse.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
                     <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
                 </div>
                 <!--Prod6-->
-                <img id="portrait" src="src\Caught MS.png" alt="Caught Me Slipping">
+                <img id="portrait" src="src_images/Caught MS.png" alt="Caught Me Slipping">
                 <h1 id="nom">Caught Me Slipping</h1>
                 <p id="niveau">RnB</p>
                 <p id="description">
@@ -125,12 +138,17 @@
                 </p>
                 <p id="prix">15 CHF</p>
                 <div class="boutons">
-                    <button> <a id="previ" href="https://soundcloud.com/prodbybrightlab/free-caught-me-slipping-prod?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">Prévisualiser</a></button>
+                    <button type="button" onclick="toggleSample('Slipping')">Prévisualiser</button>
                     <button id="achat">Acheter</button>
+                    <audio id="Slipping" controls>
+                        <source src="horse.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
                     <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
                 </div>
+
                 <!--Prod7-->
-                <img id="portrait" src="src\FB.png" alt="Flashbacks">
+                <img id="portrait" src="src_images/FB.png" alt="Flashbacks">
                 <h1 id="nom">Flashbacks</h1>
                 <p id="niveau">RnB</p>
                 <p id="description">
@@ -140,12 +158,17 @@
                 </p>
                 <p id="prix">15 CHF</p>
                 <div class="boutons">
-                    <button> <a id="previ" href="https://soundcloud.com/prodbybrightlab/free-drake-x-partynextdoor-x?in=prodbybrightlab/sets/her-loss&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">Prévisualiser</a></button>
+                    <button type="button" onclick="toggleSample('Flashbacks')">Prévisualiser</button>
                     <button id="achat">Acheter</button>
+                    <audio id="Flashbacks" controls>
+                        <source src="horse.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
                     <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
                 </div>
+
                 <!--Prod8-->
-                <img id="portrait" src="src/LN.png" alt="Late Night">
+                <img id="portrait" src="src_images/LN.png" alt="Late Night">
                 <h1 id="nom">Late Night</h1>
                 <p id="niveau">RnB</p>
                 <p id="description">
@@ -155,12 +178,55 @@
                 </p>
                 <p id="prix">15 CHF</p>
                 <div class="boutons">
-                    <button> <a id="previ" href="https://soundcloud.com/prodbybrightlab/free-lil-tjay-x-drake-type?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">Prévisualiser</a></button>
+                    <button type="button" onclick="toggleSample('LN')">Prévisualiser</button>
                     <button id="achat">Acheter</button>
+                    <audio id="LN" controls>
+                        <source src="horse.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
                     <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
                 </div>
+                <div id="pack">
 
-            </main>
-            <script src="store.js"></script>
-        </body>
-    </html>
+                    <!--Prod9-->
+                <img id="portrait" src="src_images/EKM_2.jpg" alt="EKM">
+                <h1 id="nom">Everybody Knew </h1>
+                <p id="niveau">RnB</p>
+                <p id="description">
+                    👤 prod.BsK'
+                    🎹 F# minor
+                    ⚡ 130 BPM
+                </p>
+                <p id="prix">15 CHF</p>
+                <div class="boutons">
+                    <button type="button" onclick="toggleSample('LN')">Prévisualiser</button>
+                    <button id="achat">Acheter</button>
+                    <audio id="LN" controls>
+                        <source src="src_audio/EKM.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
+                </div>
+                <div id="pack">
+                    <!--Pack 1-->
+                    <img id="portrait" src="src_images/Her Loss.png" alt="Mon Pack">
+                    <h1 id="nom">Her Loss</h1>
+                    <p id="niveau">RnB</p>
+                    <p id="description">
+                        👤 prod.BsK'
+                    </p>
+                    <p id="prix">25 CHF</p>
+                    <div class="boutons">
+                        <button> <a id="previ"
+                                href="https://soundcloud.com/prodbybrightlab/sets/her-loss?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">Prévisualiser</a></button>
+                        <button id="achat">Acheter</button>
+                        <!-- <button><a id="ajout_panier" href="_">Ajouter au Panier</a></button> -->
+                    </div>
+                </div>
+            </div>
+
+        </main>
+        <script src="store.js"></script>
+</body>
+
+</html>

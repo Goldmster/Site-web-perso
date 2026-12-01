@@ -112,14 +112,15 @@ const adminLien = boiteAdmin.querySelector(".a-lien");
 const messageAdmin = boiteAdmin.querySelector(".message");
 
 // ===== RECHERCHE =====
+// #region RECHERCHE
 champ.addEventListener("input", () => {
     const recherche = champ.value.toLowerCase();
     document.querySelectorAll(".prod").forEach((prod) => {
         prod.classList.toggle("cache", !nomDe(prod).toLowerCase().includes(recherche));
     });
 });
-
-// ===== AUTHENTIFICATION =====
+// #endregion
+// #region AUTHENTIFICATION
 function ouvrirConnexion(texte) {
     messageConnexion.textContent = texte || "";
     boiteConnexion.classList.remove("cache");
@@ -212,7 +213,7 @@ function majInterface() {
             ? "Aucun utilisateur inscrit."
             : "Utilisateurs inscrits : " + utilisateurs.map((u) => u.pseudo).join(", ");
 }
-
+// #endregion
 // ===== PANIER =====
 boutonPanier.addEventListener("click", () => {
     boitePanier.classList.toggle("cache");
@@ -344,6 +345,14 @@ document.querySelectorAll(".prod").forEach((prod) => {
         activerCarte(prod);
     }
 });
+function toggleSample(songname){
+    const element = document.getElementById(songname);
+    const styles = window.getComputedStyle(element);
+    const visibility = styles.getPropertyValue('visibility');
+    if (visibility == "hidden") document.getElementById(songname).style.visibility = "visible"; 
+    else document.getElementById(songname).style.visibility = "hidden"; 
+}
+
 ajoutees.forEach(ajouterCarte);
 
 majPanier();
