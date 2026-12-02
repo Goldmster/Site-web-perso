@@ -153,9 +153,14 @@ main {
 }
 
 /* =========================================================
-    STAGE
+    STAGE/CV
    ========================================================= */
-#stage a {
+#cv a {
+    text-decoration: none;
+    color: #83473f;
+    font-weight: bold;
+}
+    #stage a {
     text-decoration: none;
     color: #83473f;
     font-weight: bold;
