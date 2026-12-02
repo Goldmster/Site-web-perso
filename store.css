@@ -97,7 +97,6 @@ nav {
     font-weight: bold;
 }
 
-/* ===== Classes à utiliser en JavaScript ===== */
 
 /* Cache un élément */
 .cache {
@@ -111,12 +110,4 @@ nav {
 .sombre .carte {
     background-color: #393E46;
     color: white;
-}
-
-/* Personnage en danger : à mettre sur la carte */
-.danger {
-    border-color: #E2572B;
-}
-.danger #nom {
-    color: #E2572B;
 }
