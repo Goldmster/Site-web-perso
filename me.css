@@ -77,6 +77,14 @@ h1 {
     flex-direction: column;
     gap: 12px;
     transition: transform 0.3s ease;
+    width: 290px;
+    height: 100vh;
+    background-color: #111111;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
 }
 
 /* Titre de la navigation latérale. */
@@ -84,6 +92,9 @@ h1 {
     margin: 0 0 10px;
     color: #B67332;
     font-size: 22px;
+    color: white;
+    font-size: 20px;
+    margin-bottom: 40px;
 }
 
 /* Liens du menu : les destinations d'origine sont conservées. */
@@ -160,7 +171,8 @@ main {
     color: #83473f;
     font-weight: bold;
 }
-    #stage a {
+
+#stage a {
     text-decoration: none;
     color: #83473f;
     font-weight: bold;
