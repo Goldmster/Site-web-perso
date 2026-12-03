@@ -58,30 +58,31 @@
             Ajouter les informations personnelles et le CV
             aux emplacements indiqués par les commentaires.
             ================================================= -->
-        <section id="cv" class="about-section">
-            <h2>CV</h2>
-            <!-- À compléter : ajouter ici les informations du CV. -->
-            <!-- À compléter : ajouter ici un lien vers le CV PDF, si nécessaire. -->
-            <!-- Présentation -->
-            <div>
-                <p>Bright C. Ebai</p>
-                <p>01.11.2010</p>
-                <p> <a href="tel:+41767963593">+41 76 796 35 93</a></p>
-                <p>Montreux, Suisse</p>
-                <a href="mailto:bright.ebai@eduvaud.ch" class="contact-button">bright.ebai@eduvaud.ch</a><br>
-            </div>
-            <div>
-                <h3>Mes hobbies</h3>
-                <ul>
-                    <li>Football</li>
-                    <li>Codages</li>
-                    <li>Regarder des films</li>
-                    <li>Sortir avec mes amis</li>
+        <main class="main-content cv-main">
+            <section class="cv-section" aria-labelledby="cv-title">
+                <div class="cv-heading-row">
+                    <div>
+                        <p class="cv-eyebrow">PERSONAL PORTFOLIO</p>
+                        <h1 id="cv-title">My CV</h1>
+                    </div>
+                    <div class="cv-actions" aria-label="CV actions">
+                        <a class="cv-button cv-button-primary" href="src_doc/CV Bright C. Ebai.pdf" download>
+                            <span aria-hidden="true">↓</span> Download
+                        </a>
+                        <button class="cv-button cv-button-secondary" id="share-cv" type="button">
+                            <span aria-hidden="true">↑</span> Share
+                        </button>
+                    </div>
+                </div>
 
-                </ul>
-            </div>
-            <a href="src_doc/CV Bright C. Ebai.pdf">PDF</a>
-        </section>
+                <p id="share-status" class="share-status" aria-live="polite"></p>
+
+                <div class="cv-image-frame">
+                    <img class="cv-image" src="src_images/preview.png" alt="Preview of Bright Ebai's CV" width="1191"
+                        height="1684">
+                </div>
+            </section>
+        </main>
 
         <!-- =================================================
             SECTION 2 : LETTRE DE MOTIVATION
