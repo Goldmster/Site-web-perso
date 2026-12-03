@@ -236,6 +236,12 @@ main {
     padding: 10px;
     font-size: 25px;
 }
+#com textarea {
+    text-align: center;
+    padding: 10px;
+    font-size: 25px;
+    color: brown;
+}
 
 /* =========================================================
     9. LIENS DE CONTACT
@@ -336,8 +342,8 @@ h1 {
     top: 15px;
     left: 15px;
     z-index: 1001;
-    width: 40px;
-    height: 35px;
+    width: 30px;
+    height: 30px;
     padding: 8px;
     box-sizing: border-box;
     display: flex;
@@ -378,13 +384,13 @@ h1 {
 .sidebar h2 {
     margin: 0 0 10px;
     color: #B67332;
-    font-size: 22px;
+    font-size: 25px;
 }
 
 /* Liens du menu : les destinations d'origine sont conservées. */
 .sidebar a {
     color: #333333;
-    font-size: 18px;
+    font-size: 25px;
     font-family: "Boucherie Block", Arial, sans-serif;
     text-decoration: none;
 }
@@ -449,6 +455,9 @@ main {
     padding-left: 10px;
     font-size: 15px;
 }
+#lettre {
+    font-size: 25px;
+}
 
 /* =========================================================
     7. LOISIRS ET ACTIVITÉS
@@ -489,6 +498,11 @@ main {
     font-size: 15px;
 }
 
+#com h2 {
+    text-align: center;
+    padding: 10px;
+    font-size: 25px;
+}
 #com h2 {
     text-align: center;
     padding: 10px;
