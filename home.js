@@ -1,4 +1,10 @@
-let user = "BsK"; //My username
+// À chaque ouverture de la page, on demande le nom
+let user = prompt("Quel est ton nom ?");
+
+// Si la personne annule ou laisse vide, on met un nom par défaut
+if (!user || user.trim() === "") {
+    user = "User";
+}
 let time = document.getElementById("time");
 let date = document.getElementById("date");
 let greeting = document.getElementById("greeting");
