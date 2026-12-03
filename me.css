@@ -50,6 +50,7 @@ h1 {
     justify-content: space-around;
     cursor: pointer;
     background-color: #93441A;
+    border-radius: 15px;
 }
 
 /* Apparence des trois lignes du bouton. */
@@ -122,6 +123,7 @@ main {
     padding: 0 20px;
     font-family: "Times New Roman", serif;
     transition: margin-left 0.3s ease;
+    border-radius: 15px;
 }
 
 /* Quand le menu est ouvert, le contenu est décalé à droite. */
@@ -135,6 +137,7 @@ main {
 .page-header {
     padding-top: 15px;
     margin-bottom: 25px;
+    border-radius: 15px;
 }
 
 /* =========================================================
@@ -146,6 +149,7 @@ main {
     margin: 25px 0;
     padding: 18px;
     border: 1px solid #4CAF50;
+    border-radius: 15px;
 }
 
 /* Titres des sections principales. */
@@ -185,6 +189,7 @@ main {
     font-weight: bold;
     padding-left: 10px;
     font-size: 15px;
+    border-radius: 15px;
 }
 
 /* =========================================================
@@ -309,6 +314,7 @@ h1 {
     color: white;
     background-color: #93441A;
     padding: 12px;
+    border-radius: 20px;
 }
 
 /* =========================================================
@@ -423,7 +429,8 @@ main {
 .about-section {
     margin: 25px 0;
     padding: 18px;
-    border: 1px solid #4CAF50;
+    border: 1px solid #814e34;
+    border-width : medium;
 }
 
 /* Titres des sections principales. */
