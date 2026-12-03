@@ -37,7 +37,8 @@ body {
     flex-direction: column;
     justify-content: space-around;
     cursor: pointer;
-    background-color: #93441A;
+    background-color: #1d9c7c;
+    border-radius: 25px;
 }
 
 /* Apparence des trois lignes du bouton. */
@@ -59,8 +60,8 @@ body {
     box-sizing: border-box;
     padding: 75px 18px 20px;
     overflow-y: auto;
-    background-color: #EEE6D8;
-    border-right: 1px solid #93441A;
+    background-color: #95c5c7;
+    border-right: 1px solid #fcfbfb00;
     display: flex;
     flex-direction: column;
     gap: 12px;
@@ -70,7 +71,7 @@ body {
 /* Titre de la navigation latérale. */
 .sidebar h2 {
     margin: 0 0 10px;
-    color: #B67332;
+    color: #3421d8;
     font-size: 25px;
 }
 
@@ -84,7 +85,7 @@ body {
 
 /* Effet au survol des liens du menu. */
 .sidebar a:hover {
-    color: rgb(56, 163, 145);
+    color: rgb(252, 253, 253);
     text-decoration: none;
 }
 
