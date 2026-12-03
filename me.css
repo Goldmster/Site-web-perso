@@ -236,6 +236,7 @@ main {
     padding: 10px;
     font-size: 25px;
 }
+
 #com textarea {
     text-align: center;
     padding: 10px;
@@ -436,7 +437,7 @@ main {
     margin: 25px 0;
     padding: 18px;
     border: 1px solid #814e34;
-    border-width : medium;
+    border-width: medium;
 }
 
 /* Titres des sections principales. */
@@ -455,8 +456,10 @@ main {
     padding-left: 10px;
     font-size: 15px;
 }
+
 #lettre {
     font-size: 25px;
+    justify-content: center;
 }
 
 /* =========================================================
@@ -503,10 +506,17 @@ main {
     padding: 10px;
     font-size: 25px;
 }
+
 #com h2 {
     text-align: center;
     padding: 10px;
     font-size: 25px;
+}
+
+#comadd {
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
 }
 
 /* =========================================================
