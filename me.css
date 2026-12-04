@@ -577,6 +577,7 @@ main {
     padding: 18px;
     border: 1px solid #814e34;
     border-width: medium;
+    box-shadow: 6px 6px 25px rgba(0, 0, 0, 0.5);
 }
 
 /* Titres des sections principales. */
