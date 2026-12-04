@@ -226,6 +226,12 @@ main {
     flex-wrap: wrap;
     gap: 10px;
 }
+.cv-stage {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: white;
+}
 
 .cv-button {
     display: inline-flex;
