@@ -4,12 +4,14 @@ h1 {
     text-align: center;
     color: rgb(42, 179, 115);
 }
+
 body {
     font-family: Arial, sans-serif;
     background-color: #F2F4F6;
     color: #222831;
     margin: 0;
 }
+
 /* =========================================================
     3. NAVIGATION LATÉRALE RÉTRACTABLE
     Le menu est fixé à gauche. La case #menu-toggle permet
@@ -106,6 +108,7 @@ main {
 #menu-toggle:checked~main {
     margin-left: 250px;
 }
+
 nav {
     margin-top: 25px;
     padding: 10px;
@@ -114,6 +117,7 @@ nav {
     text-decoration-line: none;
     font-family: "Boucherie Block";
 }
+
 .carte {
     width: 360px;
     margin: 40px auto;
@@ -138,9 +142,11 @@ nav {
     color: #6B7280;
     margin: 0;
 }
+
 #niveau {
     font-weight: bold;
 }
+
 #btn-panier {
     margin: 4px;
     padding: 8px 14px;
@@ -151,6 +157,7 @@ nav {
     cursor: pointer;
     text-decoration: none;
 }
+
 /* Les boutons */
 .boutons button {
     margin: 4px;
@@ -162,20 +169,23 @@ nav {
     cursor: pointer;
     text-decoration: none;
 }
+
 #previ {
     text-decoration: none;
     color: white;
     cursor: pointer;
 }
+
 #achat {
     text-decoration: none;
     color: white;
     cursor: pointer;
 }
+
 #ajout_panier {
     text-decoration: none;
     color: white;
-    cursor: pointer;    
+    cursor: pointer;
 }
 
 .boutons button:hover {
@@ -188,6 +198,7 @@ nav {
     background-color: #FBE7DF;
     border-radius: 8px;
 }
+
 #prix {
     font-style: italic;
     font-weight: bold;
@@ -203,6 +214,7 @@ nav {
 .sombre {
     background-color: #222831;
 }
+
 .sombre .carte {
     background-color: #393E46;
     color: white;
