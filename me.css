@@ -358,6 +358,10 @@ main {
     text-align: left;
     font-size: 15px;
 }
+#loisirs a {
+    text-decoration: none;
+    color: rgb(102, 102, 153);
+}
 
 #loisirs li {
     color: rgb(102, 102, 153);
