@@ -166,6 +166,11 @@ main {
     padding: 5px;
     margin-top: 0;
 }
+.introduct {
+    font-weight: bold;
+    
+    font-size: 15px;
+}
 
 /* =========================================================
     STAGE/CV
