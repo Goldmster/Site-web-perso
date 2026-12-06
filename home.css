@@ -112,3 +112,21 @@ nav a:hover {
         font-size: 20px;
     }
 }
+@media (max-width: 700px) {
+    #menu-toggle:checked~main {
+        margin-left: 0;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    h1 {
+        padding-left: 55px;
+        font-size: 28px;
+    }
+
+    .about-section {
+        padding: 12px;
+    }
+}
