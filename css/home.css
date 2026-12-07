@@ -47,16 +47,16 @@ div.box {
     margin-left: 20px;
 } */
 .night {
-    background-image: url("751608625332238424.jpg");
+    background-image: url("../assets/images/751608625332238424.jpg");
 }
 .morning {
-    background-image: url("15 Powerful Morning Routines to Jumpstart Your Day.jpg");
+    background-image: url("../assets/images/15 Powerful Morning Routines to Jumpstart Your Day.jpg");
 }
 .afternoon {
-    background-image: url("808748045560397481.jpg");
+    background-image: url("../assets/images/808748045560397481.jpg");
 }
 .evening {
-    background-image: url("background1.jpg");
+    background-image: url("../assets/images/background1.jpg");
 }
 ul.links {
     position: absolute;
