@@ -166,10 +166,18 @@ main {
     padding: 5px;
     margin-top: 0;
 }
-.introduct {
+.introduct>h2 {
     font-weight: bold;
-    
-    font-size: 15px;
+    text-align: center;
+    font-size: 70px;
+    padding: 10px;
+    margin-top: 0;
+}
+#introduction {
+    font-weight: bold;
+    padding-left: 10px;
+    font-size: 30px;
+    border-radius: 15px;
 }
 
 /* =========================================================

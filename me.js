@@ -11,9 +11,9 @@ if (!user || user.trim() === "") {
 }
 
 // Récupérer la section Introduction
-const intro = document.getElementById("intro");
+const introduction = document.getElementById("introduction");
 
 // Afficher le message
-if (intro) {
-    intro.innerText = "Bienvenue " + user + " ! Découvrez mon parcours, mes compétences et mes différentes expériences à travers cette page About.";
+if (introduction) {
+    introduction.innerText = "Bienvenue " + user + " ! Découvrez mon parcours, mes compétences et mes différentes expériences à travers cette page About.";
 }

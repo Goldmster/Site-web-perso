@@ -35,7 +35,6 @@
         <h2>Navigation</h2>
         <a href="index.html">Home</a>
         <a href="store.html">Store</a>
-        <a href="#cv">CV</a>
         <a href="#lettre">Lettre de motivation</a>
         <a href="#experience">Expériences</a>
         <a href="#contacts">Mes contacts</a>
@@ -52,14 +51,14 @@
         <header class="page-header">
             <h1>About - Bright C. Ebai</h1>
         </header>
+        <section class="introduct">
+            <h2 id="introduction"></h2><!-- Le message sera ajouté automatiquement par JavaScript -->
+        </section>
 
         <!-- =================================================
             SECTION Intro
             Le texte de la lettre sera ajouté ultérieurement.
             ================================================= -->
-        <section class="introduct" id="intro">
-            <!-- Le message sera ajouté automatiquement par JavaScript -->
-        </section>
         <!-- =================================================
             SECTION 1 : CV
             Ajouter les informations personnelles et le CV
@@ -127,10 +126,17 @@
             Ajouter les informations personnelles et le CV
             aux emplacements indiqués par les commentaires.
             ================================================= -->
-            <section id="lettre" class="about-selection">
-                <h2>Bulletin Scolaire</h2>
-                <div class="about-selection" ></div>
-            </section>
+        <section id="lettre" class="about-selection">
+            <h2>Bulletin Scolaire</h2>
+            <div class="about-selection">
+                <div class="cv-actions" aria-label="CV actions">
+                    <a class="cv-button cv-button-primary" href="src_doc/Bulletins_Bright.pdf"
+                        download><!--Ajouter un Merge de tous ces pdf-->
+                        <span aria-hidden="true">↓</span> Download
+                    </a>
+                </div>
+            </div>
+        </section>
         <section id="lettre" class="about-section">
             <h2>Rapports de Stage</h2>
             <!-- À compléter : ajouter ici les différents rapports de stages. -->
@@ -174,8 +180,10 @@
                 </div>
                 <p>
                     <strong>Stage 3 - Informatique</strong><br>
-                    <a href="src_doc/Stages/Stage 3 - Informatique/Eval-Stage3-Semaine 1 Ebai Chozeh Bright.pdf">Semaine 1</a>
-                    <a href="src_doc/Stages/Stage 3 - Informatique/Eval-Stage3-Semaine 2 Ebai Chozeh Bright.pdf">Semaine 2</a>
+                    <a href="src_doc/Stages/Stage 3 - Informatique/Eval-Stage3-Semaine 1 Ebai Chozeh Bright.pdf">Semaine
+                        1</a>
+                    <a href="src_doc/Stages/Stage 3 - Informatique/Eval-Stage3-Semaine 2 Ebai Chozeh Bright.pdf">Semaine
+                        2</a>
                     <a href="_">Semaine 3</a>
                     <a href="_">Evaluation Finale</a>
                 </p>
