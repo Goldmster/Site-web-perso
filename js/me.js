@@ -19,7 +19,7 @@ if (introduction) {
 }
 // Copie le fichier
 const copyBtn = document.getElementById('copyBtn');
-const lienUrl = "https://exemple.com"; // URL à copier
+const lienUrl = "https://drive.google.com/drive/folders/1ozaulKhPPA4zyDENRwTemjWSf8Htg-vK?usp=sharing"; // URL à copier
 
 copyBtn.addEventListener('click', async () => {
     try {

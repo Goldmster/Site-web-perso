@@ -166,6 +166,7 @@ main {
     padding: 5px;
     margin-top: 0;
 }
+
 .introduct>h2 {
     font-weight: bold;
     text-align: center;
@@ -173,6 +174,7 @@ main {
     padding: 10px;
     margin-top: 0;
 }
+
 #introduction {
     font-weight: bold;
     padding-left: 10px;
@@ -239,6 +241,7 @@ main {
     flex-wrap: wrap;
     gap: 10px;
 }
+
 .cv-stage {
     display: flex;
     flex-wrap: wrap;
@@ -291,6 +294,11 @@ main {
     background: #fff;
     border-color: #b8b8bd;
 }
+.cv-button-secondary a {
+    background: #fff;
+    border-color: #b8b8bd;
+    text-decoration: none;
+}
 
 .share-status {
     min-height: 18px;
@@ -310,9 +318,11 @@ main {
     background: #fff;
     box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08);
 }
+
 .cv-image-frame:hover {
     color: rgb(243, 158, 47);
 }
+
 .cv-image {
     display: block;
     width: auto;
@@ -325,6 +335,12 @@ main {
 }
 
 #cv a {
+    text-decoration: none;
+    color: #83473f;
+    font-weight: bold;
+}
+
+#share-cv {
     text-decoration: none;
     color: #83473f;
     font-weight: bold;
@@ -371,6 +387,7 @@ main {
     text-align: left;
     font-size: 15px;
 }
+
 #loisirs a {
     text-decoration: none;
     color: rgb(102, 102, 153);
