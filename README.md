@@ -1,5 +1,5 @@
 # Site-web-perso
-Ceci est mon premier site web personnel il englobe tout mes données personnel.
+Ceci est mon premier site web personnel.
                     <nav id="lien">
                         <a href="index.html">Home</a>
                         <a href="pages/about.html">About</a>
