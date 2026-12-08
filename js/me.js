@@ -17,3 +17,15 @@ const introduction = document.getElementById("introduction");
 if (introduction) {
     introduction.innerText = "Bienvenue " + user + " ! Découvrez mon parcours, mes compétences et mes différentes expériences à travers cette page About.";
 }
+// Copie le fichier
+const copyBtn = document.getElementById('copyBtn');
+const lienUrl = "https://exemple.com"; // URL à copier
+
+copyBtn.addEventListener('click', async () => {
+    try {
+        await navigator.clipboard.writeText(lienUrl);
+        alert("Lien copié !");
+    } catch (err) {
+        console.error('Erreur lors de la copie:', err);
+    }
+});
