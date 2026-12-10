@@ -214,6 +214,7 @@ function majInterface() {
             : "Utilisateurs inscrits : " + utilisateurs.map((u) => u.pseudo).join(", ");
 }
 // #endregion
+
 // ===== PANIER =====
 boutonPanier.addEventListener("click", () => {
     boitePanier.classList.toggle("cache");
