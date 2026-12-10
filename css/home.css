@@ -35,17 +35,7 @@ div.box {
 #temperature {
     margin: 1rem auto;
 }
-#train {
-    color: red;
-    text-decoration: none;
-    font-weight: bold;
-}
-/* #train img {
-    margin-bottom: 20px;
-    margin-top: 20px;
-    margin-right: 20px;
-    margin-left: 20px;
-} */
+
 .night {
     background-image: url("../assets/images/751608625332238424.jpg");
 }
