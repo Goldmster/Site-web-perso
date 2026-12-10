@@ -19,7 +19,7 @@ if (introduction) {
 }
 // Copie le fichier
 const copyBtn = document.getElementById('copyBtn');
-const lienUrl = "https://drive.google.com/drive/folders/1ozaulKhPPA4zyDENRwTemjWSf8Htg-vK?usp=sharing"; // URL à copier
+const lienUrl = "file:///C:/Users/briebaichoz/source/Repos/Site-web-perso/assets/docs/CV%20Bright%20C.%20Ebai.pdf"; // URL à copier
 
 copyBtn.addEventListener('click', async () => {
     try {
