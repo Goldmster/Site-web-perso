@@ -1,17 +1,3 @@
-/* Le style est déjà prêt : vous travaillez seulement dans script.js */
-h1 {
-    font-weight: bold;
-    text-align: center;
-    color: rgb(42, 179, 115);
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #F2F4F6;
-    color: #222831;
-    margin: 0;
-}
-
 /* =========================================================
     3. NAVIGATION LATÉRALE RÉTRACTABLE
     Le menu est fixé à gauche. La case #menu-toggle permet
@@ -96,29 +82,24 @@ body {
     transform: translateX(-100%);
 }
 
-/* Le contenu prend toute la largeur quand le menu est fermé. */
-main {
-    margin-left: 0;
-    padding: 0 20px;
-    font-family: "Times New Roman", serif;
-    transition: margin-left 0.3s ease;
+body {
+    background-color: aliceblue;
 }
 
-/* Quand le menu est ouvert, le contenu est décalé à droite. */
-#menu-toggle:checked~main {
-    margin-left: 250px;
+.trackImg {
+    width: 200px;
+    border-radius: 30px;
 }
 
-nav {
-    margin-top: 25px;
-    padding: 10px;
-    font-size: 20px;
-    text-align: center;
-    text-decoration-line: none;
-    font-family: "Boucherie Block";
-}
-
-.carte {
+.musicHeroDiv {
+    width: 300px;
+    background-color: rgb(92, 92, 92);
+    border-radius: 10px;
+    border: solid black 2px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
     width: 360px;
     margin: 40px auto;
     padding: 24px;
@@ -126,99 +107,22 @@ nav {
     border: 3px solid transparent;
     border-radius: 16px;
     text-align: center;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 16px rgba(51, 49, 49, 0.1);
 }
 
-#portrait {
-    width: 150px;
-    border-radius: 50%;
+.trackfile {
+    border-radius: 15px;
 }
 
-#nom {
-    margin: 12px 0 4px 0;
+.musicHeroDiv * {
+    margin: 7px;
 }
-
-#description {
-    color: #6B7280;
-    margin: 0;
-}
-
-#niveau {
-    font-weight: bold;
-}
-
-#btn-panier {
-    margin: 4px;
-    padding: 8px 14px;
-    border: none;
-    border-radius: 8px;
-    background-color: #2F6F8F;
-    color: white;
-    cursor: pointer;
-    text-decoration: none;
-}
-
-/* Les boutons */
-.boutons button {
-    margin: 4px;
-    padding: 8px 14px;
-    border: none;
-    border-radius: 8px;
-    background-color: #2F6F8F;
-    color: white;
-    cursor: pointer;
-    text-decoration: none;
-}
-
-#previ {
-    text-decoration: none;
-    color: white;
-    cursor: pointer;
-}
-
-#achat {
-    text-decoration: none;
-    color: white;
-    cursor: pointer;
-}
-
-#ajout_panier {
-    text-decoration: none;
-    color: white;
-    cursor: pointer;
-}
-
-.boutons button:hover {
-    background-color: #E2572B;
-}
-
-#portrait {
-    /* margin-top: 16px;
-    padding: 12px; */
-    background-color: #FBE7DF;
-    border-radius: 8px;
-}
-
-#prix {
-    font-style: italic;
-    font-weight: bold;
-}
-
 
 /* Cache un élément */
 .cache {
     display: none;
 }
 
-/* Mode nuit : à mettre sur le body */
-.sombre {
-    background-color: #222831;
-}
-
-.sombre .carte {
-    background-color: #393E46;
-    color: white;
-}
 @media (max-width: 700px) {
     #menu-toggle:checked~main {
         margin-left: 0;
