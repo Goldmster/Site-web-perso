@@ -85,6 +85,10 @@
 body {
     background-color: aliceblue;
 }
+body h1 {
+    text-align: center;
+    font-weight: bold;
+}
 
 .trackImg {
     width: 200px;
