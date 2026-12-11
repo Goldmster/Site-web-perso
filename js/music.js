@@ -5,7 +5,7 @@ const catalogue = [
         genre: "RnB",
         producer: "prod.BsK",
         note: "A minor",
-        BPM:  80,
+        BPM: 80,
         price: 15,
         audio: {
             type: "audio",
@@ -152,7 +152,7 @@ const catalogue = [
             src: "Sha.png"
         },
     },
-        {
+    {
         id: 10,
         name: "Prod 10",
         genre: "",
