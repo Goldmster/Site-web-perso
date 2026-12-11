@@ -137,19 +137,19 @@ const catalogue = [
     },
     {
         id: 9,
-        name: "Shawty",
+        name: "Everybody Knew but me",
         genre: "Rnb",
         producer: "prod.BsK",
-        note: "A minor",
-        BPM: 80,
+        note: "F# minor",
+        BPM: 130,
         price: 15,
         audio: {
             type: "audio",
-            src: "BL_009_Shawty_F#minor_114BPM.mp3",
+            src: "EKM.mp3",
         },
         img:
         {
-            src: "Sha.png"
+            src: "EKM_2.jpg"
         },
     }
 ]; 
