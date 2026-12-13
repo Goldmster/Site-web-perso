@@ -154,18 +154,18 @@ const catalogue = [
     },
     {
         id: 10,
-        name: "Prod 10",
-        genre: "",
-        producer: "prod.BsK",
-        note: "",
-        BPM: 140,
-        price: 0,
+        name: "Tell Me Something Real",
+        genre: "RnB",
+        producer: "prod.BsK & How3ver2",
+        note: "Bb minor",
+        BPM: 83,
+        price: 15,
         audio: {
             type: "audio",
-            src: "",
+            src: "TMSR.mp3",
         },
         img: {
-            src: ""
+            src: "New York photo spot Brooklyn Bridge.jpg"
         },
     },
     {
