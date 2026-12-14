@@ -181,7 +181,7 @@ const catalogue = [
             src: "Winter_arc.mp3",
         },
         img: {
-            src: "yo.jpg"
+            src: "macabra.png"
         },
     },
     // {
