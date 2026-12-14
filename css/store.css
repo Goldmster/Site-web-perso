@@ -97,6 +97,10 @@ body h1 {
 .trackImg {
     width: 200px;
     border-radius: 30px;
+    min-width: 200px;
+    min-width: 200px ;
+    min-height: 200px;
+    max-height: 200px;
 }
 
 .musicHeroDiv {
@@ -133,6 +137,7 @@ body h1 {
     display: flex;
     flex-wrap: wrap;
 }
+
 
 /* Cache un élément */
 .cache {
