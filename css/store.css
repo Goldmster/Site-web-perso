@@ -129,6 +129,11 @@ body h1 {
     margin: 7px;
 }
 
+#musicHeros {
+    display: flex;
+    flex-wrap: wrap;
+}
+
 /* Cache un élément */
 .cache {
     display: none;
