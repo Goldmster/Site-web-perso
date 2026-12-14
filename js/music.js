@@ -178,10 +178,10 @@ const catalogue = [
         price: 0,
         audio: {
             type: "audio",
-            src: "",
+            src: "Winter_arc.mp3",
         },
         img: {
-            src: ""
+            src: "yo.jpg"
         },
     },
     // {
