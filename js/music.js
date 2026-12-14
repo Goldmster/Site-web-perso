@@ -170,12 +170,12 @@ const catalogue = [
     },
     {
         id: 11,
-        name: "Prod 11",
-        genre: "",
+        name: "Macabra (EXCLU)",
+        genre: "Trap",
         producer: "prod.BsK",
-        note: "",
-        BPM: 140,
-        price: 0,
+        note: "C minor",
+        BPM: 100,
+        price: 20,
         audio: {
             type: "audio",
             src: "Winter_arc.mp3",
