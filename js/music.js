@@ -5,7 +5,7 @@ const catalogue = [
         genre: "RnB",
         producer: "prod.BsK",
         note: "A minor",
-        BPM:  80,
+        BPM: 80,
         price: 15,
         audio: {
             type: "audio",
@@ -151,5 +151,261 @@ const catalogue = [
         {
             src: "EKM_2.jpg"
         },
+    },
+    {
+        id: 10,
+        name: "Tell Me Something Real",
+        genre: "RnB",
+        producer: "prod.BsK & How3ver2",
+        note: "Bb minor",
+        BPM: 83,
+        price: 15,
+        audio: {
+            type: "audio",
+            src: "TMSR.mp3",
+        },
+        img: {
+            src: "New York photo spot Brooklyn Bridge.jpg"
+        },
+    },
+    {
+        id: 11,
+        name: "Prod 11",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 12,
+        name: "Prod 12",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 13,
+        name: "Prod 13",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 14,
+        name: "Prod 14",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 15,
+        name: "Prod 15",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 16,
+        name: "Prod 16",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 17,
+        name: "Prod 17",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 18,
+        name: "Prod 18",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 19,
+        name: "Prod 19",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 20,
+        name: "Prod 20",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 21,
+        name: "Prod 21",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 22,
+        name: "Prod 22",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 23,
+        name: "Prod 23",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 24,
+        name: "Prod 24",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 25,
+        name: "Prod 25",
+        genre: "",
+        producer: "prod.BsK",
+        note: "",
+        BPM: 140,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: ""
+        },
     }
-]; 
+]
