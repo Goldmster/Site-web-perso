@@ -16,4 +16,3 @@ for (let track of catalogue) {
         </div>
         `
 }
-
