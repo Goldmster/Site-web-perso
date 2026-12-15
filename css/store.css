@@ -98,7 +98,7 @@ body h1 {
     width: 200px;
     border-radius: 30px;
     min-width: 200px;
-    min-width: 200px ;
+    min-width: 200px;
     min-height: 200px;
     max-height: 200px;
 }
@@ -138,6 +138,10 @@ body h1 {
     flex-wrap: wrap;
 }
 
+#panier {
+    text-align: center;
+    font-weight: bold;
+}
 
 /* Cache un élément */
 .cache {

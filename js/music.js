@@ -167,6 +167,7 @@ const catalogue = [
         img: {
             src: "New York photo spot Brooklyn Bridge.jpg"
         },
+        
     },
     {
         id: 11,
