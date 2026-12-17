@@ -4,6 +4,7 @@ let btnVider = document.getElementById("btn-vider");
 let imgPath = "../assets/images/";
 
 // On récupère le panier enregistré (une liste d'id), ou une liste vide
+// Used to convert a JSON string into a JavaScript object or array.
 let panier = JSON.parse(localStorage.getItem("panier")) || [];
 
 // Afficher le panier
