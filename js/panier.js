@@ -27,7 +27,7 @@ function afficherPanier() {
         }
     }
 
-    // 2. On relie les boutons "Retirer" (après la boucle, à cause de innerHTML +=)
+    // 2. On relie les boutons "Retirer"
     for (let track of catalogue) {
         if (panier.includes(track.id)) {
             let bouton = document.getElementById("retirer-" + track.id);
@@ -48,6 +48,7 @@ function afficherPanier() {
 // Retirer une prod : on garde tous les id sauf celui-là
 function retirer(id) {
     panier = panier.filter((x) => x !== id);
+    // convertit une valeur JavaScript (objet, tableau, etc.) en une chaîne de caractères au format JSON
     localStorage.setItem("panier", JSON.stringify(panier));
     afficherPanier();
 }
