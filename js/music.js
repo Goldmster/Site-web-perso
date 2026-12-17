@@ -184,38 +184,38 @@ const catalogue = [
             src: "macabra.png"
         },
     },
-    // {
-    //     id: 12,
-    //     name: "Prod 12",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
-    // {
-    //     id: 13,
-    //     name: "Prod 13",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
+    {
+        id: 12,
+        name: "Main Character",
+        genre: "Trap",
+        producer: "prod.BsK",
+        note: "C# minor",
+        BPM: 158,
+        price: 10,
+        audio: {
+            type: "audio",
+            src: "Moder_1.mp3",
+        },
+        img: {
+            src: "ae719cc2b787b9266847231a99c8f4e7.jpg"
+        },
+    },
+    {
+        id: 13,
+        name: "Should've stay",
+        genre: "RnB",
+        producer: "prod.BsK x prodbyElk",
+        note: "Ab major",
+        BPM: 90,
+        price: 10,
+        audio: {
+            type: "audio",
+            src: "Should've stay ELK x BSK.mp3",
+        },
+        img: {
+            src: "123418014.jpg"
+        },
+    },
     // {
     //     id: 14,
     //     name: "Prod 14",
