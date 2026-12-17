@@ -138,11 +138,6 @@ body h1 {
     flex-wrap: wrap;
 }
 
-#panier {
-    text-align: center;
-    font-weight: bold;
-}
-
 /* Cache un élément */
 .cache {
     display: none;
