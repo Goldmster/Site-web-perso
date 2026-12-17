@@ -14,4 +14,4 @@ const nomAffiche = (typeof user !== "undefined") ? user : "User";
 // Afficher le message
 if (introduction) {
     introduction.innerText = "Bienvenue " + nomAffiche + " ! Découvrez mon parcours, mes compétences et mes différentes expériences à travers cette page About.";
-}
+} 

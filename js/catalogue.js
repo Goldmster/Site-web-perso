@@ -1,10 +1,9 @@
-//Ceci nous sert de voir si on arrive à bien voir le catalogue
-console.log(catalogue)
-//On defini les valeurs à utilisé plus tard
 let musicHeros = document.getElementById("musicHeros")
+let messagePanier = document.getElementById("message-panier");
 let musicPath = "../assets/audio/";
 let imgPath = "../assets/images/";
-// Ici c'est la boucle de condition qui ajoute les objets créer dans music.js
+
+// 1. Afficher chaque prod, avec un bouton qui a un id unique : btn-1, btn-2, ...
 for (let track of catalogue) {
     musicHeros.innerHTML += `
     <div id="${track.id}" class="musicHeroDiv">
@@ -14,6 +13,37 @@ for (let track of catalogue) {
             <h4>👤${track.producer} 🎹${track.note} ⚡${track.BPM} BPM</h4>
             <h4>${track.price} CHF</h4>
             <audio controls src="${musicPath + track.audio.src}" class="trackfile"></audio>
+            <button id="btn-${track.id}">Ajouter au panier</button>
             </div>
             `
-        }
+}
+
+// 2. Relier chaque bouton à sa prod
+//    (on le fait APRÈS la première boucle, car innerHTML += efface
+//     les clics déjà reliés)
+for (let track of catalogue) {
+    let bouton = document.getElementById("btn-" + track.id);
+    bouton.addEventListener("click", () => {
+        ajouter(track.id, track.name);
+    });
+}
+
+// 3. Ajouter une prod au panier
+function ajouter(id, nom) {
+    // On récupère le panier enregistré (une liste d'id), ou une liste vide
+    let panier = JSON.parse(localStorage.getItem("panier")) || [];
+
+    if (panier.includes(id)) {
+        messagePanier.innerText = nom + " est déjà dans le panier";
+    } else {
+        panier.push(id);
+        // On enregistre le panier (comme sessionStorage, mais il reste après la fermeture)
+        localStorage.setItem("panier", JSON.stringify(panier));
+        messagePanier.innerText = nom + " ajouté au panier ✅";
+    }
+
+    // Le message disparaît après 3 secondes
+    setTimeout(() => {
+        messagePanier.innerText = "";
+    }, 3000);
+}

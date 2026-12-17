@@ -75,7 +75,7 @@ const catalogue = [
         producer: "prod.BsK",
         note: "G minor",
         BPM: 122,
-        price: 15 + " CHF",
+        price: 15,
         audio: {
             type: "audio",
             src: "Maria Maria Remix - ProdbyBrightlab.mp3",
