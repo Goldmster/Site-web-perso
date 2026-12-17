@@ -2,30 +2,16 @@
 // INTRODUCTION PERSONNALISÉE
 // ========================================
 
-// Demander le nom à chaque entrée sur la page
-// let user = prompt("Quel est ton nom ?");
-
-// // Nom par défaut si la personne annule ou laisse vide
-// if (!user || user.trim() === "") {
-//     user = "User";
-// }
-
 // Récupérer la section Introduction
 let introduction = document.getElementById("introduction");
 
-// // Afficher le message
-if (introduction) {
-    introduction.innerText = "Bienvenue " + user + " ! Découvrez mon parcours, mes compétences et mes différentes expériences à travers cette page About.";
+// "user" vient de main.js (chargé avant ce fichier)
+if (typeof user === "undefined") {
+    console.error("main.js n'est pas chargé : ajoute <script src=\"../js/main.js\"></script> avant me.js");
 }
-// // Copie le fichier
-// const copyBtn = document.getElementById('copyBtn');
-// const lienUrl = "file:///C:/Users/briebaichoz/source/Repos/Site-web-perso/assets/docs/CV%20Bright%20C.%20Ebai.pdf"; // URL à copier
+const nomAffiche = (typeof user !== "undefined") ? user : "User";
 
-// copyBtn.addEventListener('click', async () => {
-//     try {
-//         await navigator.clipboard.writeText(lienUrl);
-//         alert("Lien copié !");
-//     } catch (err) {
-//         console.error('Erreur lors de la copie:', err);
-//     }
-// });
+// Afficher le message
+if (introduction) {
+    introduction.innerText = "Bienvenue " + nomAffiche + " ! Découvrez mon parcours, mes compétences et mes différentes expériences à travers cette page About.";
+}
