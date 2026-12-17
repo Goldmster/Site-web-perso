@@ -102,6 +102,14 @@ body h1 {
     border-radius: 16px;
     box-shadow: 0 4px 16px rgba(51, 49, 49, 0.1);
     text-align: center;
+    transition: 0.2s;
+}
+
+/* Survol d'un bloc : bordure verte, le bloc monte et l'ombre grandit */
+.musicHeroDiv:hover {
+    border-color: #1d9c7c;
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(29, 156, 124, 0.25);
 }
 
 .musicHeroDiv * {
@@ -142,6 +150,7 @@ button:hover {
 button:active {
     transform: translateY(0);
 }
+
 .musicHeroDiv button {
     background-color: #1d9c7c;
 }
