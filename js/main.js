@@ -1,22 +1,18 @@
-let user = localStorage.getItem("user");
+let user = sessionStorage.getItem("user");
 
 // Si aucun nom n'est enregistré, on le demande (une seule fois)
 if (!user) {
-    user = prompt("Quel est ton nom ?");
+    const reponse = prompt("Quel est ton nom ?");
 
-    if (user && user.trim() !== "") {
-        // On sauvegarde le nom pour les prochaines visites
-        localStorage.setItem("user", user.trim());
-        user = user.trim();
+    if (user && reponse.trim() !== "") {
+        user = reponse.trim();
+        // sauvegardé uniquement pendant la session
+        sessionStorage.setItem("user", user)
     } else {
         // Nom par défaut, non sauvegardé : la question sera reposée la prochaine fois
         user = "User";
     }
+    // Afficher le message
 }
 
 const introduction = document.getElementById("introduction");
-
-// Afficher le message
-if (introduction) {
-    introduction.innerText = "Hello, " + user + " ! ";
-}
