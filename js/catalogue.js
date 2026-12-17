@@ -1,9 +1,10 @@
+//Ceci nous sert de voir si on arrive à bien voir le catalogue
 console.log(catalogue)
-
+//On defini les valeurs à utilisé plus tard
 let musicHeros = document.getElementById("musicHeros")
 let musicPath = "../assets/audio/";
 let imgPath = "../assets/images/";
-
+// Ici c'est la boucle de condition qui ajoute les objets créer dans music.js
 for (let track of catalogue) {
     musicHeros.innerHTML += `
     <div id="${track.id}" class="musicHeroDiv">

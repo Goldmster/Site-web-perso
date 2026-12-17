@@ -1,3 +1,4 @@
+// Ici on crée les "objets" pour les utilisé dans l'Html 
 const catalogue = [
     {
         id: 1,
