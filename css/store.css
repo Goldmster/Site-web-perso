@@ -24,6 +24,33 @@ body h1 {
     pointer-events: none;
 }
 
+.panierDiv {
+    text-decoration: none;
+}
+
+#panier {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 0 18px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font: inherit;  
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+
+}
+
+#panier:hover {
+    transform: translateY(-1px);
+}
+
 /* Bouton à trois lignes */
 .menu-button {
     position: fixed;
@@ -175,7 +202,7 @@ button:active {
     z-index: 1002;
     padding: 14px 28px;
     border-radius: 30px;
-    background-color: #67ac9b;
+    background-color: #6fddc294;
     color: white;
     font-weight: bold;
 }
