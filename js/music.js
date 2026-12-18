@@ -250,38 +250,38 @@ const catalogue = [
             src: "1141169993103374497.jpg"
         },
     },
-    // {
-    //     id: 16,
-    //     name: "Prod 16",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
-    // {
-    //     id: 17,
-    //     name: "Prod 17",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
+    {
+        id: 16,
+        name: "Didn't mean it",
+        genre: "RnB",
+        producer: "prod.BsK",
+        note: "Cminor",
+        BPM: 130,
+        price: 5,
+        audio: {
+            type: "audio",
+            src: "BL_013_Didn't mean it_Cminor_130BPM.mp3",
+        },
+        img: {
+            src: "DMt.png"
+        },
+    },
+    {
+        id: 17,
+        name: "Somewhere",
+        genre: "Rnb",
+        producer: "prod.BsK",
+        note: "Gminor",
+        BPM: 125,
+        price: 10,
+        audio: {
+            type: "audio",
+            src: "BL_008_Somewhere_Gminor_125BPM.mp3",
+        },
+        img: {
+            src: "Somewhere.png"
+        },
+    },
     // {
     //     id: 18,
     //     name: "Prod 18",
