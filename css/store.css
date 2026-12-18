@@ -23,8 +23,9 @@ body::before {
 
 body h1 {
     text-align: center;
-    color: #c02f15cc;
+    color: #ffffffcc;
     font-size: 50px;
+    font-family: "Bodoni MT Black";
 }
 
 
@@ -100,7 +101,7 @@ body h1 {
     display: flex;
     flex-direction: column;
     gap: 12px;
-    background-color: #ec91e5;
+    background-color: #ec91e49a;
     transition: transform 0.3s ease;
 }
 
