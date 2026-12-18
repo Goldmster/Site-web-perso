@@ -168,7 +168,7 @@ const catalogue = [
         img: {
             src: "New York photo spot Brooklyn Bridge.jpg"
         },
-        
+
     },
     {
         id: 11,
@@ -218,22 +218,22 @@ const catalogue = [
             src: "123418014.jpg"
         },
     },
-    // {
-    //     id: 14,
-    //     name: "Prod 14",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
+    {
+        id: 14,
+        name: "Silence",
+        genre: "RnB",
+        producer: "prod.BsK",
+        note: "Aminor",
+        BPM: 95,
+        price: 10,
+        audio: {
+            type: "audio",
+            src: "BL_001_silence_Aminor_95BPM.mp3",
+        },
+        img: {
+            src: "1069675349012331404.jpg"
+        },
+    },
     // {
     //     id: 15,
     //     name: "Prod 15",
