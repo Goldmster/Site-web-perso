@@ -6,6 +6,19 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image: url("../assets/images/fond.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    transform: scale(1.1);
 }
 
 body h1 {
@@ -223,6 +236,8 @@ button:active {
 
 /* Une carte blanche par prod */
 #liste-panier li {
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
     display: flex;
     flex-wrap: wrap;
     align-items: center;
