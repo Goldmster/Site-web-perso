@@ -215,7 +215,7 @@ button:active {
     z-index: 1002;
     padding: 14px 28px;
     border-radius: 30px;
-    background-color: #6fddc294;
+    background-color: #dd6fce94;
     color: white;
     font-weight: bold;
 }
@@ -265,7 +265,7 @@ button:active {
     max-width: 700px;
     margin: 20px auto;
     text-align: right;
-    color: #1d9c7c;
+    color: #ffffff;
 }
 
 #btn-vider {
