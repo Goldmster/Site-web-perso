@@ -234,22 +234,22 @@ const catalogue = [
             src: "1069675349012331404.jpg"
         },
     },
-    // {
-    //     id: 15,
-    //     name: "Prod 15",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
+    {
+        id: 15,
+        name: "Tequila",
+        genre: "RnB",
+        producer: "prod.BsK",
+        note: "Eminor",
+        BPM: 135,
+        price: 8,
+        audio: {
+            type: "audio",
+            src: "BL_011_tequila_Eminor_135BPM.mp3",
+        },
+        img: {
+            src: "1141169993103374497.jpg"
+        },
+    },
     // {
     //     id: 16,
     //     name: "Prod 16",
