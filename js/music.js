@@ -314,22 +314,22 @@ const catalogue = [
             src: "Don toliver.png"
         },
     },
-    // {
-    //     id: 20,
-    //     name: "Prod 20",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
+    {
+        id: 20,
+        name: "Bug",
+        genre: "Trap",
+        producer: "prod.BsK",
+        note: "Emajor",
+        BPM: 140,
+        price: 7,
+        audio: {
+            type: "audio",
+            src: "bug_3.mp3",
+        },
+        img: {
+            src: "SKYFACE.jpg"
+        },
+    },
     // {
     //     id: 21,
     //     name: "Prod 21",
