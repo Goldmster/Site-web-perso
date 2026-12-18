@@ -9,7 +9,7 @@ body {
     
 }
 
-body::before {
+/* body::before {
     content: "";
     position: fixed;
     inset: 0;
@@ -19,7 +19,7 @@ body::before {
     background-position: center;
     filter: blur(5px);
     transform: scale(1.1);
-}
+} */
 
 body h1 {
     text-align: center;
@@ -38,8 +38,9 @@ body h1 {
     pointer-events: none;
 }
 
-.panierDiv {
+.panier {
     text-decoration: none;
+    object-position: right;
 }
 
 #panier {
