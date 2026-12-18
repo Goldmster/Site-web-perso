@@ -1,8 +1,11 @@
 /* ===================== STORE + PANIER ===================== */
-
-body {
-    background-color: aliceblue;
+html {
+    background-image: url("télécharger (2).jpg");
 }
+
+/* body {
+    background-color: aliceblue;
+} */
 
 body h1 {
     text-align: center;
