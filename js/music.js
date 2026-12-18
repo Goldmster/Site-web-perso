@@ -282,38 +282,38 @@ const catalogue = [
             src: "Somewhere.png"
         },
     },
-    // {
-    //     id: 18,
-    //     name: "Prod 18",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
-    // {
-    //     id: 19,
-    //     name: "Prod 19",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
+    {
+        id: 18,
+        name: "Fill Me",
+        genre: "RnB",
+        producer: "prod.BsK",
+        note: "Dminor",
+        BPM: 130,
+        price: 12,
+        audio: {
+            type: "audio",
+            src: "BL_007_Fill me_Dminor_130BPM.mp3",
+        },
+        img: {
+            src: "Fill Me.png"
+        },
+    },
+    {
+        id: 19,
+        name: "Don't Forget",
+        genre: "Rnb",
+        producer: "prod.BsK",
+        note: "C# minor",
+        BPM: 75,
+        price: 20,
+        audio: {
+            type: "audio",
+            src: "Dont_Forget.mp3",
+        },
+        img: {
+            src: "Don toliver.png"
+        },
+    },
     // {
     //     id: 20,
     //     name: "Prod 20",
