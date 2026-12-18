@@ -1,11 +1,12 @@
 /* ===================== STORE + PANIER ===================== */
-html {
-    background-image: url("télécharger (2).jpg");
-}
-
-/* body {
+body {
     background-color: aliceblue;
-} */
+    background-image: url("../assets/images/990369774828856549.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
 
 body h1 {
     text-align: center;
@@ -110,9 +111,9 @@ body h1 {
 
 /* Survol d'un bloc : bordure verte, le bloc monte et l'ombre grandit */
 .musicHeroDiv:hover {
-    border-color: #1d9c7c;
+    border-color: #cf19b1;
     transform: translateY(-6px);
-    box-shadow: 0 10px 24px rgba(29, 156, 124, 0.25);
+    box-shadow: 0 10px 24px rgba(83, 14, 104, 0.25);
 }
 
 .musicHeroDiv * {
@@ -155,12 +156,12 @@ button:active {
 }
 
 .musicHeroDiv button {
-    background-color: #1d9c7c;
+    background-color: #933ab6;
 }
 
 #liste-panier button,
 #btn-vider {
-    background-color: #c02f15;
+    background-color: #ce125a;
 }
 
 
