@@ -1,7 +1,7 @@
 const packs = [
     {
         id: 1,
-        name: "Still Got ur voicemail",
+        name: "Private Room",
         genre: "RnB",
         producer: "prod.BsK",
         price: 15,
