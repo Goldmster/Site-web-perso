@@ -328,72 +328,72 @@ const catalogue = [
         },
         img: {
             src: "SKYFACE.jpg"
+        }, 
+    },
+    {
+        id: 21,
+        name: "Silence",
+        genre: "RnB",
+        producer: "prod.BsK",
+        note: "Aminor",
+        BPM: 95,
+        price: 10,
+        audio: {
+            type: "audio",
+            src: "BL_001_silence_Aminor_95BPM.mp3",
+        },
+        img: {
+            src: ""
         },
     },
-    // {
-    //     id: 21,
-    //     name: "Prod 21",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
-    // {
-    //     id: 22,
-    //     name: "Prod 22",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
-    // {
-    //     id: 23,
-    //     name: "Prod 23",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
-    // {
-    //     id: 24,
-    //     name: "Prod 24",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // },
+    {
+        id: 22,
+        name: "Baby",
+        genre: "RnB",
+        producer: "prod.BsK",
+        note: "Aminor",
+        BPM: 80,
+        price: 10,
+        audio: {
+            type: "audio",
+            src: "BL_002_Baby_Aminor_80BPM.mp3",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 23,
+        name: "Long Time",
+        genre: "RnB",
+        producer: "prod.BsK",
+        note: "Bb major",
+        BPM: 95,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "BL_003_long_Time_B♭ major_95BPM.mp3",
+        },
+        img: {
+            src: ""
+        },
+    },
+    {
+        id: 24,
+        name: "Everybody Knew but me",
+        genre: "RnB",
+        producer: "prod.BsK",
+        note: "F# minor",
+        BPM: 130,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "BL_014_Everybody Knew but Me_F#minor_130BPM.mp3",
+        },
+        img: {
+            src: ""
+        },
+    },
     // {
     //     id: 25,
     //     name: "Prod 25",
