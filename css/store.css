@@ -275,6 +275,25 @@ button:active {
     margin: 25px auto;
 }
 
+/* Liste des sons d'un pack : elle défile si il y en a beaucoup */
+.listeSons {
+    width: 100%;
+    max-height: 220px;
+    overflow-y: auto;
+}
+
+.sonPack p {
+    margin: 4px 0 0;
+    font-weight: bold;
+}
+
+.sonPack audio {
+    width: 100%;
+}
+#packsHeros {
+    display: flex;
+    flex-wrap: wrap;
+}
 
 /* ===== TÉLÉPHONE ===== */
 
