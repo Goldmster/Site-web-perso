@@ -15,17 +15,17 @@ const packs = [
             { name: "Still got your voicemail", src: "BL_010_Still Got ur Voicemail_80BPM.mp3" }
         ]
     },
-    {
-        id: 102,
-        name: "Bientôt Dispo",
-        genre: "_",
-        producer: "prod.BsK",
-        price: 30,
-        img: { src: "_" },
-        sons: [
-            { name: "Son 1", src: "son6.mp3" },
-    //         { name: "Son 2", src: "son7.mp3" },
-    //         { name: "Son 3", src: "son8.mp3" }
-        ]
-    },
+    // {
+    //     id: 102,
+    //     name: "Bientôt Dispo",
+    //     genre: "_",
+    //     producer: "prod.BsK",
+    //     price: 30,
+    //     img: { src: "_" },
+    //     sons: [
+    //         { name: "Son 1", src: "son6.mp3" },
+    // //         { name: "Son 2", src: "son7.mp3" },
+    // //         { name: "Son 3", src: "son8.mp3" }
+    //     ]
+    // },
 ];
