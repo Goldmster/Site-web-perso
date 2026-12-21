@@ -2,57 +2,70 @@
 <html lang="fr">
 
 <head>
-    <!-- =====================================================
-        1. CONFIGURATION DE LA PAGE
-        ===================================================== -->
+    <!-- 1. CONFIGURATION DE LA PAGE -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - prodBsK</title>
+    <title>prod.BsK</title>
     <link rel="stylesheet" href="../css/bsk.css">
     <link rel="icon" type="image/x-icon" href="../favicon/bonbon_fav (2).ico">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
 </head>
 
 <body>
+    <!-- =====================================================
+        2. MENU LATÉRAL
+        Ces 3 éléments (case, bouton, menu) doivent être EN DEHORS
+        de <main> : le CSS décale <main> avec "#menu-toggle:checked ~ main".
+        ===================================================== -->
+    <input type="checkbox" id="menu-toggle" aria-label="Ouvrir ou fermer le menu">
+
+    <label for="menu-toggle" class="menu-button" aria-label="Afficher ou masquer la navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <nav class="sidebar">
+        <h2>Navigation</h2>
+        <a href="../index.html">Home</a>
+        <a href="store.html">Store</a>
+        <a href="about.html">About</a>
+        <a href="https://linktr.ee/prodbybrightlab">Linktree</a>
+    </nav>
+
+    <!-- =====================================================
+        3. CONTENU
+        ===================================================== -->
     <main>
-        <!-- =====================================================
-        2. COMMANDE DE LA BARRE LATÉRALE
-        La case à cocher permet d'ouvrir et de rétracter le menu
-        sans JavaScript. Le label sert de bouton.
-        ===================================================== -->
-        <input type="checkbox" id="menu-toggle" aria-label="Ouvrir ou fermer le menu">
-
-        <label for="menu-toggle" class="menu-button" aria-label="Afficher ou masquer la navigation">
-            <span></span>
-            <span></span>
-            <span></span>
-        </label>
-
-        <!-- =====================================================
-        3. NAVIGATION LATÉRALE
-        Les liens internes dirigent vers les différentes
-        sections de la page. Les liens existants sont conservés.
-        ===================================================== -->
-        <nav id="lien" class="sidebar">
-            <h2>Navigation</h2>
-            <a href="../index.html">Home</a>
-            <a href="../pages/store.html">Store</a>
-            <a href="https://linktr.ee/prodbybrightlab">Linktree</a>
-        </nav>
-        <!-- En-tête de la page -->
         <header class="page-header">
-            <h1>About - prodBsK</h1>
+            <h1>prod.BsK</h1>
+            <p class="slogan">Born to stay King</p>
         </header>
-        <!-- =====================================================
-        Presentation Du beatmaker
-        ===================================================== -->
+
         <section>
-            <h2>prod.BsK</h2>
-            <p>Alors moi je suis prod.BsK, je suis basé à Montreux et sa fait 1 an et demi que je fais des prods</p>
-            <p>J'utilise <a href="https://www.image-line.com/">Fl Studio 26</a> comme DAW</p>
+            <h2>Qui suis-je ?</h2>
+            <p>Moi c'est prod.BsK, beatmaker basé à Montreux. Ça fait un an et demi que je fais des prods.</p>
+            <p>Je travaille sur <a href="https://www.image-line.com/">FL Studio 26</a>.</p>
+        </section>
+
+        <section>
+            <h2>Écouter et me suivre</h2>
+            <div class="liens">
+                <a href="https://on.soundcloud.com/cqUA1qICQOf0nkIzZu" target="_blank" rel="noopener">SoundCloud</a>
+                <a href="https://www.instagram.com/prodbybrightlab" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://www.tiktok.com/@ripmsprodbybrightlab" target="_blank" rel="noopener">TikTok</a>
+                <a href="https://linktr.ee/prodbybrightlab" target="_blank" rel="noopener">Linktree</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+            <p>Artiste ou intéressé par mes beats ? Écris-moi :</p>
+            <p><a href="mailto:brightlab.productions@gmail.com">brightlab.productions@gmail.com</a></p>
         </section>
     </main>
 
+    <script src="../js/main.js"></script>
 </body>
 
 </html>

@@ -1,13 +1,11 @@
 /* =========================================================
     1. BASE DE LA PAGE
-    Les couleurs et la police de base du fichier original
-    sont conservées.
    ========================================================= */
 body {
+    margin: 0;
     font-family: Arial, sans-serif;
     background-color: #EEE6D8;
     color: #333333;
-    margin: 0;
 }
 
 /* =========================================================
@@ -15,175 +13,34 @@ body {
    ========================================================= */
 h1 {
     margin: 0;
+    padding: 12px 12px 12px 60px;   /* 60px à gauche : laisse la place au bouton du menu */
+    font-family: "Sofia", Arial, sans-serif;
     font-size: 35px;
-    font-family: "Sofia";
-    color: white;
-    background-color: #5a3881a6;
-    padding: 12px;
-}
-
-#lien {
-
-    text-decoration: none;
-}
-
-/* =========================================================
-    3. NAVIGATION LATÉRALE RÉTRACTABLE
-    Le menu est fixé à gauche. La case #menu-toggle permet
-    de le masquer ou de l'afficher sans JavaScript.
-   ========================================================= */
-
-/* Case à cocher masquée : elle pilote l'état du menu. */
-#menu-toggle {
-    position: absolute;
-    opacity: 0;
-    pointer-events: none;
-}
-
-/* Bouton à trois lignes pour ouvrir/fermer le menu. */
-.menu-button {
-    position: fixed;
-    top: 15px;
-    left: 15px;
-    z-index: 1001;
-    width: 42px;
-    height: 42px;
-    padding: 8px;
-    box-sizing: border-box;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-    cursor: pointer;
-    background-color: #9138da88;
-    border-radius: 15px;
-}
-
-/* Apparence des trois lignes du bouton. */
-.menu-button span {
-    display: block;
-    height: 3px;
-    width: 100%;
-    background-color: white;
-}
-
-/* Position et dimensions du menu latéral. */
-.sidebar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 1000;
-    width: 250px;
-    height: 100vh;
-    box-sizing: border-box;
-    padding: 75px 18px 20px;
-    overflow-y: auto;
-    background-color: #EEE6D8;
-    border-right: 1px solid #113068d5;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    transition: transform 0.3s ease;
-    width: 290px;
-    height: 100vh;
-    background-color: #111111;
-    padding: 20px;
-    position: fixed;
-    top: 0;
-    left: 0;
-    box-sizing: border-box;
-}
-
-/* Titre de la navigation latérale. */
-.sidebar h2 {
-    margin: 0 0 10px;
-    color: #B67332;
-    font-size: 22px;
-    color: white;
-    font-size: 20px;
-    margin-bottom: 40px;
-}
-
-/* Liens du menu : les destinations d'origine sont conservées. */
-.sidebar a {
-    color: #333333;
-    font-size: 18px;
-    font-family: "Boucherie Block", Arial, sans-serif;
-    text-decoration: none;
-}
-
-/* Effet au survol des liens du menu. */
-.sidebar a:hover {
-    color: rgb(56, 163, 145);
-    text-decoration: none;
-}
-
-/* Menu rétracté lorsque la case n'est pas cochée. */
-#menu-toggle:not(:checked)~.sidebar {
-    transform: translateX(-100%);
-}
-
-/* Le contenu prend toute la largeur quand le menu est fermé. */
-main {
-    margin-left: 0;
-    padding: 0 20px;
-    font-family: "Times New Roman", serif;
-    transition: margin-left 0.3s ease;
-    border-radius: 15px;
-}
-
-/* Quand le menu est ouvert, le contenu est décalé à droite. */
-#menu-toggle:checked~main {
-    margin-left: 250px;
-}
-
-/* =========================================================
-    4. EN-TÊTE DE LA PAGE
-   ========================================================= */
-.page-header {
-    padding-top: 15px;
-    margin-bottom: 25px;
-    border-radius: 15px;
-}
-
-/* =========================================================
-    1. BASE DE LA PAGE
-    Les couleurs et la police de base du fichier original
-    sont conservées.
-   ========================================================= */
-body {
-    font-family: Arial, sans-serif;
-    background-color: #EEE6D8;
-    color: #333333;
-    margin: 0;
-}
-
-/* =========================================================
-    2. TITRE PRINCIPAL
-   ========================================================= */
-h1 {
-    margin: 0;
-    font-size: 35px;
-    font-family: "Sofia";
     color: white;
     background-color: #796fd3;
-    padding: 12px;
     border-radius: 20px;
 }
 
+.slogan {
+    margin: 10px 0 0;
+    text-align: center;
+    font-style: italic;
+    font-size: 20px;
+    color: #796fd3;
+}
+
 /* =========================================================
-    3. NAVIGATION LATÉRALE RÉTRACTABLE
-    Le menu est fixé à gauche. La case #menu-toggle permet
-    de le masquer ou de l'afficher sans JavaScript.
+    3. MENU LATÉRAL (sans JavaScript)
    ========================================================= */
 
-/* Case à cocher masquée : elle pilote l'état du menu. */
+/* Case à cocher cachée : elle ouvre/ferme le menu */
 #menu-toggle {
     position: absolute;
     opacity: 0;
     pointer-events: none;
 }
 
-/* Bouton à trois lignes pour ouvrir/fermer le menu. */
+/* Bouton à trois lignes */
 .menu-button {
     position: fixed;
     top: 15px;
@@ -196,19 +53,16 @@ h1 {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    cursor: pointer;
     background-color: #376da0b6;
+    border-radius: 15px;
+    cursor: pointer;
 }
 
-/* Apparence des trois lignes du bouton. */
 .menu-button span {
-    display: block;
     height: 3px;
-    width: 100%;
     background-color: white;
 }
 
-/* Position et dimensions du menu latéral. */
 .sidebar {
     position: fixed;
     top: 0;
@@ -219,22 +73,20 @@ h1 {
     box-sizing: border-box;
     padding: 75px 18px 20px;
     overflow-y: auto;
-    background-color: #EEE6D8;
-    border-right: 1px solid #3741ce;
     display: flex;
     flex-direction: column;
     gap: 12px;
+    background-color: #EEE6D8;
+    border-right: 1px solid #3741ce;
     transition: transform 0.3s ease;
 }
 
-/* Titre de la navigation latérale. */
 .sidebar h2 {
     margin: 0 0 10px;
     color: #884db9d7;
     font-size: 25px;
 }
 
-/* Liens du menu : les destinations d'origine sont conservées. */
 .sidebar a {
     color: #333333;
     font-size: 25px;
@@ -242,18 +94,16 @@ h1 {
     text-decoration: none;
 }
 
-/* Effet au survol des liens du menu. */
 .sidebar a:hover {
     color: rgb(56, 163, 145);
-    text-decoration: none;
 }
 
-/* Menu rétracté lorsque la case n'est pas cochée. */
+/* Menu caché quand la case n'est pas cochée */
 #menu-toggle:not(:checked)~.sidebar {
     transform: translateX(-100%);
 }
 
-/* Le contenu prend toute la largeur quand le menu est fermé. */
+/* Le contenu se décale quand le menu est ouvert */
 main {
     margin-left: 0;
     padding: 0 20px;
@@ -261,19 +111,61 @@ main {
     transition: margin-left 0.3s ease;
 }
 
-/* Quand le menu est ouvert, le contenu est décalé à droite. */
 #menu-toggle:checked~main {
     margin-left: 250px;
 }
 
 /* =========================================================
-    4. EN-TÊTE DE LA PAGE
+    4. EN-TÊTE ET SECTIONS
    ========================================================= */
 .page-header {
     padding-top: 15px;
     margin-bottom: 25px;
 }
 
+/* Une carte blanche par section */
+section {
+    margin-bottom: 20px;
+    padding: 20px 24px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 16px rgba(51, 49, 49, 0.1);
+}
+
+section h2 {
+    margin-top: 0;
+    color: #796fd3;
+}
+
+section a {
+    color: #796fd3;
+}
+
+/* Boutons de liens (SoundCloud, Instagram...) */
+.liens {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.liens a {
+    padding: 10px 24px;
+    background-color: #796fd3;
+    color: white;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.liens a:hover {
+    background-color: #5a3881;
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+    5. TÉLÉPHONE
+   ========================================================= */
 @media (max-width: 700px) {
     #menu-toggle:checked~main {
         margin-left: 0;
@@ -284,11 +176,6 @@ main {
     }
 
     h1 {
-        padding-left: 55px;
         font-size: 28px;
-    }
-
-    .about-section {
-        padding: 12px;
     }
 }
