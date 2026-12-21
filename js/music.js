@@ -394,20 +394,20 @@ const catalogue = [
             src: ""
         },
     },
-    // {
-    //     id: 25,
-    //     name: "Prod 25",
-    //     genre: "",
-    //     producer: "prod.BsK",
-    //     note: "",
-    //     BPM: 140,
-    //     price: 0,
-    //     audio: {
-    //         type: "audio",
-    //         src: "",
-    //     },
-    //     img: {
-    //         src: ""
-    //     },
-    // }
+    {
+        id: 25,
+        name: "Moonlight",
+        genre: "RnB",
+        producer: "prod.BsK x prodbyElk",
+        note: "E minor",
+        BPM: 91,
+        price: 10,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: "777574691942969656.jpg"
+        },
+    }
 ]
