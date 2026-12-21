@@ -375,7 +375,7 @@ const catalogue = [
             src: "BL_003_long_Time_B♭ major_95BPM.mp3",
         },
         img: {
-            src: "650277633740571212.jpg"
+            src: "The vibe earlier this week __.jpg"
         },
     },
     {
