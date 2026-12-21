@@ -409,5 +409,21 @@ const catalogue = [
         img: {
             src: "777574691942969656.jpg"
         },
+    },
+    {
+        id: 26,
+        name: "One more summer",
+        genre: "RnB",
+        producer: "prod.BsK",
+        note: "E minor",
+        BPM: 0,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "",
+        },
+        img: {
+            src: "_"
+        },
     }
 ]
