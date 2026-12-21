@@ -391,7 +391,7 @@ const catalogue = [
             src: "EKM.mp3",
         },
         img: {
-            src: ""
+            src: "1101059809021456332.jpg"
         },
     },
     {
