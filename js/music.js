@@ -408,7 +408,7 @@ const catalogue = [
         },
         img: {
             src: "777574691942969656.jpg"
-        },
+        }, 
     },
     {
         id: 26,
