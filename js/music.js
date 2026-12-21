@@ -343,7 +343,7 @@ const catalogue = [
             src: "BL_001_silence_Aminor_95BPM.mp3",
         },
         img: {
-            src: ""
+            src: "952370652462110967.jpg"
         },
     },
     {
@@ -359,7 +359,7 @@ const catalogue = [
             src: "BL_002_Baby_Aminor_80BPM.mp3",
         },
         img: {
-            src: ""
+            src: "Mundaii.jpg"
         },
     },
     {
@@ -375,7 +375,7 @@ const catalogue = [
             src: "BL_003_long_Time_B♭ major_95BPM.mp3",
         },
         img: {
-            src: ""
+            src: "650277633740571212.jpg"
         },
     },
     {
