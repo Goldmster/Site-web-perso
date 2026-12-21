@@ -328,7 +328,7 @@ const catalogue = [
         },
         img: {
             src: "SKYFACE.jpg"
-        }, 
+        },
     },
     {
         id: 21,
@@ -404,7 +404,7 @@ const catalogue = [
         price: 10,
         audio: {
             type: "audio",
-            src: "",
+            src: "ELK x BsK Moonlight 91BPM E Minor.mp3",
         },
         img: {
             src: "777574691942969656.jpg"
@@ -415,15 +415,31 @@ const catalogue = [
         name: "One more summer",
         genre: "RnB",
         producer: "prod.BsK",
+        note: "_",
+        BPM: 0,
+        price: 0,
+        audio: {
+            type: "audio",
+            src: "Drake x Tiakola.mp3",
+        },
+        img: {
+            src: "549087379591469967.jpg"
+        },
+    },
+    {
+        id: 27,
+        name: "Left The Lights On",
+        genre: "RnB",
+        producer: "prod.BsK",
         note: "E minor",
         BPM: 0,
         price: 0,
         audio: {
             type: "audio",
-            src: "",
+            src: "PartyNextdoor x Drake.mp3",
         },
         img: {
-            src: "_"
+            src: "#warbyparker #toocoolforschool #doberman.jpg"
         },
     }
 ]
