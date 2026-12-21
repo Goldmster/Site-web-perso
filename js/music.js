@@ -439,7 +439,7 @@ const catalogue = [
             src: "PartyNextdoor x Drake.mp3",
         },
         img: {
-            src: "#warbyparker #toocoolforschool #doberman.jpg"
+            src: "doberman.jpg"
         },
     }
 ]
