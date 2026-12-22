@@ -423,7 +423,7 @@ const catalogue = [
             src: "Drake x Tiakola.mp3",
         },
         img: {
-            src: "549087379591469967.jpg"
+            src: "872572496625513839.jpg"
         },
     },
     {
